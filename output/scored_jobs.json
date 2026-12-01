@@ -8250,7 +8250,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-05-20",
-    "date_last_seen": "2026-11-22"
+    "date_last_seen": "2026-12-01"
   },
   "lam research::product manager 4": {
     "company": "Lam Research",
@@ -8295,7 +8295,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-05-20",
-    "date_last_seen": "2026-11-30"
+    "date_last_seen": "2026-12-01"
   },
   "capco::product owner-payments": {
     "company": "Capco",
@@ -19399,7 +19399,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-06-28",
-    "date_last_seen": "2026-08-10"
+    "date_last_seen": "2026-12-01"
   },
   "tata communications::product manager \u2013 sms": {
     "company": "Tata Communications",
@@ -32677,7 +32677,7 @@
       "senior_role"
     ],
     "date_found": "2026-08-27",
-    "date_last_seen": "2026-09-06"
+    "date_last_seen": "2026-12-01"
   },
   "incedo inc.::product owner": {
     "company": "Incedo Inc.",
@@ -35190,7 +35190,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-09-10",
-    "date_last_seen": "2026-11-24"
+    "date_last_seen": "2026-12-01"
   },
   "confidential jobs::product manager, business systems": {
     "company": "Confidential Jobs",
@@ -37801,7 +37801,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-09-26",
-    "date_last_seen": "2026-11-30"
+    "date_last_seen": "2026-12-01"
   },
   "recruiterflow::associate product manager": {
     "company": "Recruiterflow",
@@ -38320,7 +38320,7 @@
       "skills_gap"
     ],
     "date_found": "2026-09-30",
-    "date_last_seen": "2026-10-02"
+    "date_last_seen": "2026-12-01"
   },
   "phonepe::product manager, hr": {
     "company": "PhonePe",
@@ -40049,7 +40049,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-10-08",
-    "date_last_seen": "2026-11-30"
+    "date_last_seen": "2026-12-01"
   },
   "thommidhi::product manager intern": {
     "company": "Thommidhi",
@@ -40885,7 +40885,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-10-12",
-    "date_last_seen": "2026-11-30"
+    "date_last_seen": "2026-12-01"
   },
   "goreach::product manager": {
     "company": "GoReach",
@@ -42460,7 +42460,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-10-17",
-    "date_last_seen": "2026-10-19"
+    "date_last_seen": "2026-12-01"
   },
   "careerowl.in::product manager": {
     "company": "Careerowl.in",
@@ -43123,7 +43123,7 @@
       "ats_keyword_rich"
     ],
     "date_found": "2026-10-22",
-    "date_last_seen": "2026-11-30"
+    "date_last_seen": "2026-12-01"
   },
   "kulfi::product manager": {
     "company": "Kulfi",
@@ -43657,7 +43657,7 @@
       "skills_gap"
     ],
     "date_found": "2026-10-24",
-    "date_last_seen": "2026-11-30"
+    "date_last_seen": "2026-12-01"
   },
   "broadridge::product owner - tax reporting": {
     "company": "Broadridge",
@@ -45948,7 +45948,7 @@
       "strong_saas_fit"
     ],
     "date_found": "2026-11-09",
-    "date_last_seen": "2026-11-11"
+    "date_last_seen": "2026-12-01"
   },
   "wells fargo::product owner: market maker & options clearing (vp)": {
     "company": "Wells Fargo",
@@ -49753,7 +49753,7 @@
       "ats_keyword_rich"
     ],
     "date_found": "2026-11-29",
-    "date_last_seen": "2026-11-30"
+    "date_last_seen": "2026-12-01"
   },
   "serrala::product owner - 3283": {
     "company": "Serrala",
@@ -49813,7 +49813,7 @@
       "skills_match"
     ],
     "date_found": "2026-11-30",
-    "date_last_seen": "2026-11-30"
+    "date_last_seen": "2026-12-01"
   },
   "olympus corporation::it product owner grc and legal": {
     "company": "Olympus Corporation",
@@ -49839,7 +49839,7 @@
       "strong_saas_fit"
     ],
     "date_found": "2026-11-30",
-    "date_last_seen": "2026-11-30"
+    "date_last_seen": "2026-12-01"
   },
   "techaivv technologies::ai product owner- pharma industry": {
     "company": "TechAIVV Technologies",
@@ -49865,7 +49865,7 @@
       "ats_keyword_rich"
     ],
     "date_found": "2026-11-30",
-    "date_last_seen": "2026-11-30"
+    "date_last_seen": "2026-12-01"
   },
   "ivy::product manager": {
     "company": "Ivy",
@@ -49889,7 +49889,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-11-30",
-    "date_last_seen": "2026-11-30"
+    "date_last_seen": "2026-12-01"
   },
   "tapmind::product manager": {
     "company": "TapMind",
@@ -49911,5 +49911,182 @@
     ],
     "date_found": "2026-11-30",
     "date_last_seen": "2026-11-30"
+  },
+  "gushwork::associate product manager": {
+    "company": "Gushwork",
+    "title": "Associate Product Manager",
+    "ats_score": 68,
+    "fit_score": 78,
+    "reasoning": "Hard rules pass (4 years meets 3-year minimum). Resume covers many core keywords but lacks several AI\u2011agent specific tools and integration terms, lowering the ATS score; overall domain and GenAI experience give a solid fit.",
+    "missing_keywords": [
+      "Claude Code",
+      "Cursor",
+      "Codex",
+      "API integration",
+      "webhooks",
+      "MCP",
+      "A/B testing"
+    ],
+    "fit_flags": [
+      "strong_genai_fit",
+      "strong_saas_fit",
+      "ats_keyword_rich"
+    ],
+    "date_found": "2026-12-01",
+    "date_last_seen": "2026-12-01"
+  },
+  "linxed::technical product manager": {
+    "company": "Linxed",
+    "title": "Technical Product Manager",
+    "ats_score": 78,
+    "fit_score": 76,
+    "reasoning": "The candidate meets the 3\u2011year minimum and has a matching title level, but lacks several JD\u2011specific terms such as LLMs and predictive analytics, which lowers the ATS score. The strongest keyword gap is the absence of \"LLMs\".",
+    "missing_keywords": [
+      "LLMs",
+      "predictive analytics",
+      "learning analytics",
+      "product roadmap",
+      "KPIs",
+      "analytics framework",
+      "product discovery",
+      "release cycles"
+    ],
+    "fit_flags": [
+      "strong_genai_fit",
+      "strong_saas_fit",
+      "domain_match",
+      "ats_keyword_rich"
+    ],
+    "date_found": "2026-12-01",
+    "date_last_seen": "2026-12-01"
+  },
+  "toshbro medicals pvt ltd::assistant product manager": {
+    "company": "Toshbro Medicals Pvt Ltd",
+    "title": "Assistant Product Manager",
+    "ats_score": 45,
+    "fit_score": 70,
+    "reasoning": "The resume meets the 4-year experience requirement and has no senior title conflict, but the job description provides no concrete keywords, resulting in low ATS keyword density; the strongest gap is the absence of any listed JD-specific tools or methodologies.",
+    "missing_keywords": [
+      "OKRs",
+      "A/B testing",
+      "Mixpanel",
+      "Snowflake",
+      "Jobs-to-be-Done"
+    ],
+    "fit_flags": [
+      "strong_saas_fit",
+      "strong_genai_fit",
+      "skills_match"
+    ],
+    "date_found": "2026-12-01",
+    "date_last_seen": "2026-12-01"
+  },
+  "cgi::builder product manager": {
+    "company": "CGI",
+    "title": "Builder Product Manager",
+    "ats_score": 68,
+    "fit_score": 78,
+    "reasoning": "The candidate meets the 4-year experience requirement and the title aligns with the role, but the resume lacks several typical product manager keywords from the JD, lowering the ATS score; the strongest gap is the absence of explicit metrics-driven frameworks like OKRs or RICE.",
+    "missing_keywords": [
+      "OKRs",
+      "RICE prioritization",
+      "A/B testing",
+      "Mixpanel",
+      "NPS improvement"
+    ],
+    "fit_flags": [
+      "strong_saas_fit",
+      "strong_genai_fit",
+      "skills_match",
+      "ats_keyword_poor"
+    ],
+    "date_found": "2026-12-01",
+    "date_last_seen": "2026-12-01"
+  },
+  "revoptic::product manager": {
+    "company": "RevOptic",
+    "title": "Product Manager",
+    "ats_score": 66,
+    "fit_score": 72,
+    "reasoning": "The candidate meets the 4\u2011year experience requirement and the title aligns closely with the Product Manager role, but the job description provides no specific keywords, resulting in moderate ATS confidence and a good overall fit based on domain experience.",
+    "missing_keywords": [
+      "OKRs",
+      "A/B testing",
+      "Roadmap planning",
+      "User research",
+      "Metrics tracking",
+      "Product analytics (e.g., Mixpanel)",
+      "Customer segmentation"
+    ],
+    "fit_flags": [
+      "strong_saas_fit",
+      "strong_genai_fit",
+      "skills_match"
+    ],
+    "date_found": "2026-12-01",
+    "date_last_seen": "2026-12-01"
+  },
+  "allegis global solutions::product owner ii": {
+    "company": "Allegis Global Solutions",
+    "title": "Product Owner II",
+    "ats_score": 65,
+    "fit_score": 70,
+    "reasoning": "No hard rule violations; the resume contains relevant product management keywords but the JD provides no specific terms, leading to a moderate ATS score and a decent fit based on domain experience.",
+    "missing_keywords": [],
+    "fit_flags": [
+      "domain_match",
+      "skills_match",
+      "strong_saas_fit",
+      "strong_genai_fit"
+    ],
+    "date_found": "2026-12-01",
+    "date_last_seen": "2026-12-01"
+  },
+  "n-able::product manager - asset monitoring": {
+    "company": "N-able",
+    "title": "Product Manager - Asset Monitoring",
+    "ats_score": 55,
+    "fit_score": 60,
+    "reasoning": "The candidate meets the 4\u2011year experience requirement and title level, but the resume lacks many JD\u2011specific terms such as asset monitoring and ticketing integrations, lowering the ATS score; the biggest keyword gap is the absence of any mention of asset monitoring or related integrations.",
+    "missing_keywords": [
+      "asset monitoring",
+      "ticketing integration",
+      "PSA integration",
+      "observability",
+      "alerting",
+      "noise reduction",
+      "MSP",
+      "security monitoring",
+      "device health"
+    ],
+    "fit_flags": [
+      "skills_match",
+      "domain_mismatch",
+      "strong_saas_fit",
+      "ats_keyword_poor"
+    ],
+    "date_found": "2026-12-01",
+    "date_last_seen": "2026-12-01"
+  },
+  "accenture in india::product owner - digital sales": {
+    "company": "Accenture in India",
+    "title": "Product Owner - Digital Sales",
+    "ats_score": 45,
+    "fit_score": 70,
+    "reasoning": "Hard rules pass (4 years experience, no senior title requirement). ATS score is low due to missing many JD-specific keywords, while the candidate's background aligns reasonably with a product owner role in digital sales.",
+    "missing_keywords": [
+      "OKRs",
+      "A/B testing",
+      "Roadmap planning",
+      "Digital sales strategy",
+      "Customer journey mapping"
+    ],
+    "fit_flags": [
+      "strong_saas_fit",
+      "strong_genai_fit",
+      "skills_gap"
+    ],
+    "date_found": "2026-12-01",
+    "date_last_seen": "2026-12-01"
   }
 }
