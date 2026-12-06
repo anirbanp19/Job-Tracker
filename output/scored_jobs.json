@@ -30998,7 +30998,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-08-20",
-    "date_last_seen": "2026-12-05"
+    "date_last_seen": "2026-12-06"
   },
   "origin medical research lab::product manager": {
     "company": "Origin Medical Research Lab",
@@ -32718,7 +32718,7 @@
       "skills_gap"
     ],
     "date_found": "2026-08-27",
-    "date_last_seen": "2026-09-20"
+    "date_last_seen": "2026-12-06"
   },
   "uni seoul::associate product manager (beauty & personal care)": {
     "company": "Uni Seoul",
@@ -38956,7 +38956,7 @@
       "strong_saas_fit"
     ],
     "date_found": "2026-10-03",
-    "date_last_seen": "2026-12-05"
+    "date_last_seen": "2026-12-06"
   },
   "aimleap::associate product manager": {
     "company": "AIMLEAP",
@@ -43364,7 +43364,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-10-23",
-    "date_last_seen": "2026-12-05"
+    "date_last_seen": "2026-12-06"
   },
   "msd::product manager- poultry": {
     "company": "MSD",
@@ -43657,7 +43657,7 @@
       "skills_gap"
     ],
     "date_found": "2026-10-24",
-    "date_last_seen": "2026-12-05"
+    "date_last_seen": "2026-12-06"
   },
   "broadridge::product owner - tax reporting": {
     "company": "Broadridge",
@@ -50365,7 +50365,7 @@
       "skills_match"
     ],
     "date_found": "2026-12-04",
-    "date_last_seen": "2026-12-05"
+    "date_last_seen": "2026-12-06"
   },
   "omnifi::business analyst / product owner": {
     "company": "Omnifi",
@@ -50386,7 +50386,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-12-04",
-    "date_last_seen": "2026-12-05"
+    "date_last_seen": "2026-12-06"
   },
   "responsive::product manager ii": {
     "company": "Responsive",
@@ -50407,7 +50407,7 @@
       "skills_match"
     ],
     "date_found": "2026-12-04",
-    "date_last_seen": "2026-12-05"
+    "date_last_seen": "2026-12-06"
   },
   "abhibus::associate / product manager": {
     "company": "Abhibus",
@@ -50457,7 +50457,7 @@
       "skills_gap"
     ],
     "date_found": "2026-12-04",
-    "date_last_seen": "2026-12-05"
+    "date_last_seen": "2026-12-06"
   },
   "sandvik coromant::product manager - solution specialist, digital services": {
     "company": "Sandvik Coromant",
@@ -50633,7 +50633,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-12-05",
-    "date_last_seen": "2026-12-05"
+    "date_last_seen": "2026-12-06"
   },
   "techdome::technical product manager, genai": {
     "company": "TechDome",
@@ -50656,7 +50656,7 @@
       "ats_keyword_rich"
     ],
     "date_found": "2026-12-05",
-    "date_last_seen": "2026-12-05"
+    "date_last_seen": "2026-12-06"
   },
   "thomson reuters::product manager, uk practice software": {
     "company": "Thomson Reuters",
@@ -50680,7 +50680,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-12-05",
-    "date_last_seen": "2026-12-05"
+    "date_last_seen": "2026-12-06"
   },
   "dr. reddy's laboratories::digital product manager - pharmacovigilance": {
     "company": "Dr. Reddy's Laboratories",
@@ -50726,7 +50726,7 @@
       "ats_keyword_rich"
     ],
     "date_found": "2026-12-05",
-    "date_last_seen": "2026-12-05"
+    "date_last_seen": "2026-12-06"
   },
   "qad::product manager (direct procurement)": {
     "company": "QAD",
@@ -50769,7 +50769,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-12-05",
-    "date_last_seen": "2026-12-05"
+    "date_last_seen": "2026-12-06"
   },
   "cybrilla::associate product manager": {
     "company": "Cybrilla",
@@ -50784,7 +50784,7 @@
       "strong_genai_fit"
     ],
     "date_found": "2026-12-05",
-    "date_last_seen": "2026-12-05"
+    "date_last_seen": "2026-12-06"
   },
   "krayr solutions::product manager": {
     "company": "Krayr Solutions",
@@ -50827,5 +50827,57 @@
     ],
     "date_found": "2026-12-05",
     "date_last_seen": "2026-12-05"
+  },
+  "the cigna group::agile product owner: telephony": {
+    "company": "The Cigna Group",
+    "title": "Agile Product Owner: Telephony",
+    "ats_score": 58,
+    "fit_score": 55,
+    "reasoning": "Hard rules are satisfied (4 years experience, no senior title requirement). The resume lacks several core telephony and Amazon Connect keywords, lowering the ATS score, and the domain mismatch reduces the fit score.",
+    "missing_keywords": [
+      "Amazon Connect",
+      "IVR",
+      "CTI Integration",
+      "Program Increment",
+      "Change Readiness",
+      "Self-service",
+      "Deflection",
+      "Telephony",
+      "Voice of Customer",
+      "Roadmap"
+    ],
+    "fit_flags": [
+      "domain_mismatch",
+      "skills_gap",
+      "strong_saas_fit",
+      "ats_keyword_poor"
+    ],
+    "date_found": "2026-12-06",
+    "date_last_seen": "2026-12-06"
+  },
+  "\u0161koda auto volkswagen india private limited::product manager- ao nb": {
+    "company": "\u0160koda Auto Volkswagen India Private Limited",
+    "title": "Product Manager- AO NB",
+    "ats_score": 55,
+    "fit_score": 45,
+    "reasoning": "The resume meets the 4\u2011year experience requirement and has no senior title, but it lacks many core automotive\u2011project keywords such as SAP, quality management, and risk management, resulting in a modest ATS score and a low domain fit.",
+    "missing_keywords": [
+      "SAP Systems",
+      "Quality Management System",
+      "Risk Management",
+      "Change Management Process",
+      "Budget Management",
+      "Project Planning",
+      "Commercial Target Setting",
+      "Conflict Management",
+      "PEP process",
+      "Aeko rounds"
+    ],
+    "fit_flags": [
+      "domain_mismatch",
+      "skills_gap"
+    ],
+    "date_found": "2026-12-06",
+    "date_last_seen": "2026-12-06"
   }
 }
