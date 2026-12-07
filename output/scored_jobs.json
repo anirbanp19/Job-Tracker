@@ -22530,7 +22530,7 @@
       "skills_match"
     ],
     "date_found": "2026-07-11",
-    "date_last_seen": "2026-11-21"
+    "date_last_seen": "2026-12-07"
   },
   "xoxoday::product manager (b2b rewards/loyalty/incentives, ai)": {
     "company": "Xoxoday",
@@ -32718,7 +32718,7 @@
       "skills_gap"
     ],
     "date_found": "2026-08-27",
-    "date_last_seen": "2026-12-06"
+    "date_last_seen": "2026-12-07"
   },
   "uni seoul::associate product manager (beauty & personal care)": {
     "company": "Uni Seoul",
@@ -44487,7 +44487,7 @@
       "skills_match"
     ],
     "date_found": "2026-10-30",
-    "date_last_seen": "2026-10-30"
+    "date_last_seen": "2026-12-07"
   },
   "orbitouch outsourcing private limited::product manager": {
     "company": "Orbitouch Outsourcing Private Limited",
@@ -47713,7 +47713,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-11-20",
-    "date_last_seen": "2026-11-21"
+    "date_last_seen": "2026-12-07"
   },
   "aimleap::product manager- saas/b2b": {
     "company": "AIMLEAP",
@@ -50656,7 +50656,7 @@
       "ats_keyword_rich"
     ],
     "date_found": "2026-12-05",
-    "date_last_seen": "2026-12-06"
+    "date_last_seen": "2026-12-07"
   },
   "thomson reuters::product manager, uk practice software": {
     "company": "Thomson Reuters",
@@ -50726,7 +50726,7 @@
       "ats_keyword_rich"
     ],
     "date_found": "2026-12-05",
-    "date_last_seen": "2026-12-06"
+    "date_last_seen": "2026-12-07"
   },
   "qad::product manager (direct procurement)": {
     "company": "QAD",
@@ -50769,7 +50769,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-12-05",
-    "date_last_seen": "2026-12-06"
+    "date_last_seen": "2026-12-07"
   },
   "cybrilla::associate product manager": {
     "company": "Cybrilla",
@@ -50784,7 +50784,7 @@
       "strong_genai_fit"
     ],
     "date_found": "2026-12-05",
-    "date_last_seen": "2026-12-06"
+    "date_last_seen": "2026-12-07"
   },
   "krayr solutions::product manager": {
     "company": "Krayr Solutions",
@@ -50879,5 +50879,343 @@
     ],
     "date_found": "2026-12-06",
     "date_last_seen": "2026-12-06"
+  },
+  "waphire::kirana club : product manager ii - commerce": {
+    "company": "WapHire",
+    "title": "Kirana Club : Product Manager II - Commerce",
+    "ats_score": 55,
+    "fit_score": 75,
+    "reasoning": "No hard rule violations; the resume contains relevant experience but the JD provides few explicit keywords, leading to moderate ATS confidence and a good overall fit.",
+    "missing_keywords": [
+      "OKRs",
+      "A/B testing",
+      "Marketplace dynamics",
+      "Two-sided platform",
+      "Growth metrics (MAU)",
+      "NPS improvement"
+    ],
+    "fit_flags": [
+      "domain_match",
+      "skills_match",
+      "strong_genai_fit",
+      "strong_saas_fit",
+      "ats_keyword_poor"
+    ],
+    "date_found": "2026-12-07",
+    "date_last_seen": "2026-12-07"
+  },
+  "perfect ventures::technical product manager": {
+    "company": "Perfect Ventures",
+    "title": "Technical Product Manager",
+    "ats_score": 65,
+    "fit_score": 72,
+    "reasoning": "No hard rule violations; the resume contains relevant experience and keywords but lacks many JD\u2011specific terms, resulting in a moderate ATS score and a decent fit based on domain and skill overlap.",
+    "missing_keywords": [
+      "OKRs",
+      "A/B testing",
+      "Metrics tracking (e.g., MAU, NPS)",
+      "Roadmap planning",
+      "Stakeholder communication frameworks"
+    ],
+    "fit_flags": [
+      "strong_saas_fit",
+      "strong_genai_fit",
+      "skills_match"
+    ],
+    "date_found": "2026-12-07",
+    "date_last_seen": "2026-12-07"
+  },
+  "accompany akki::kirana club : product manager ii - commerce": {
+    "company": "Accompany Akki",
+    "title": "Kirana Club : Product Manager II - Commerce",
+    "ats_score": 65,
+    "fit_score": 78,
+    "reasoning": "Hard rules are satisfied (4 years experience, no senior title requirement). The resume contains many relevant product management terms but lacks several common JD keywords, lowering the ATS score.",
+    "missing_keywords": [
+      "OKRs",
+      "A/B testing",
+      "Metrics tracking",
+      "Roadmap planning",
+      "User segmentation"
+    ],
+    "fit_flags": [
+      "strong_saas_fit",
+      "strong_genai_fit",
+      "skills_match"
+    ],
+    "date_found": "2026-12-07",
+    "date_last_seen": "2026-12-07"
+  },
+  "intellipaat::associate product manager (apm) \u2013 web & growth": {
+    "company": "Intellipaat",
+    "title": "Associate Product Manager (APM) \u2013 Web & Growth",
+    "ats_score": 48,
+    "fit_score": 72,
+    "reasoning": "The resume shows 4+ years of relevant product experience and matches the associate level title, so hard rules pass, but the job description provides no concrete keywords, resulting in low keyword density for ATS. The biggest gap is the lack of explicit growth\u2011focused metrics and tools.",
+    "missing_keywords": [
+      "A/B testing",
+      "Growth metrics (e.g., MAU, NPS)",
+      "OKRs",
+      "Mixpanel or Amplitude",
+      "User acquisition funnel",
+      "Cohort analysis",
+      "SQL reporting for growth",
+      "Product analytics dashboards"
+    ],
+    "fit_flags": [
+      "domain_match",
+      "skills_match",
+      "strong_saas_fit"
+    ],
+    "date_found": "2026-12-07",
+    "date_last_seen": "2026-12-07"
+  },
+  "mor | stock trading app::product manager": {
+    "company": "MOR | Stock Trading App",
+    "title": "Product Manager",
+    "ats_score": 68,
+    "fit_score": 62,
+    "reasoning": "Hard rules pass (4 years meets the 3\u2011year minimum). The resume contains many generic product management keywords but lacks fintech\u2011specific terms and trading\u2011domain language, lowering both scores.",
+    "missing_keywords": [
+      "Fintech",
+      "Trading platform",
+      "A/B testing",
+      "OKRs",
+      "User metrics (NPS, MAU)",
+      "SQL analytics for trading data"
+    ],
+    "fit_flags": [
+      "domain_mismatch",
+      "skills_gap",
+      "ats_keyword_poor"
+    ],
+    "date_found": "2026-12-07",
+    "date_last_seen": "2026-12-07"
+  },
+  "super trading app::growth product manager": {
+    "company": "Super Trading App",
+    "title": "Growth Product Manager",
+    "ats_score": 42,
+    "fit_score": 68,
+    "reasoning": "The resume meets the hard rules (4 years experience, no senior title), but the JD provides no concrete keywords, resulting in low keyword density; the biggest gap is the lack of growth\u2011focused metrics and experimentation terms.",
+    "missing_keywords": [
+      "A/B testing",
+      "Growth metrics (MAU, DAU, NPS)",
+      "OKRs",
+      "Cohort analysis",
+      "Mixpanel or Amplitude",
+      "Product\u2011led growth (PLG)",
+      "Funnel optimization",
+      "Retention analysis"
+    ],
+    "fit_flags": [
+      "domain_match",
+      "skills_match",
+      "ats_keyword_poor",
+      "strong_saas_fit"
+    ],
+    "date_found": "2026-12-07",
+    "date_last_seen": "2026-12-07"
+  },
+  "google::product manager, google cloud business platform": {
+    "company": "Google",
+    "title": "Product Manager, Google Cloud Business Platform",
+    "ats_score": 42,
+    "fit_score": 66,
+    "reasoning": "The resume meets the hard rules (4 years experience, no senior title requirement). ATS score is low due to minimal keyword overlap with the vague JD, while the candidate's SaaS and GenAI background gives a moderate fit for a Google Cloud product role.",
+    "missing_keywords": [
+      "Google Cloud Platform",
+      "GCP services",
+      "API design",
+      "Scalability",
+      "OKRs",
+      "A/B testing",
+      "Metrics tracking",
+      "Customer onboarding",
+      "Marketplace dynamics"
+    ],
+    "fit_flags": [
+      "skills_match",
+      "strong_saas_fit",
+      "ats_keyword_poor"
+    ],
+    "date_found": "2026-12-07",
+    "date_last_seen": "2026-12-07"
+  },
+  "js talent hub::technical product manager \u2013 ai & cybersecurity": {
+    "company": "JS Talent Hub",
+    "title": "Technical Product Manager \u2013 AI & Cybersecurity",
+    "ats_score": 45,
+    "fit_score": 55,
+    "reasoning": "The resume lacks many explicit AI/cybersecurity keywords and the title is a level below the target, resulting in a modest ATS score; the biggest gap is missing cybersecurity-specific terms.",
+    "missing_keywords": [
+      "cybersecurity",
+      "threat modeling",
+      "security compliance",
+      "SIEM",
+      "OKRs"
+    ],
+    "fit_flags": [
+      "skills_gap",
+      "domain_mismatch",
+      "strong_genai_fit"
+    ],
+    "date_found": "2026-12-07",
+    "date_last_seen": "2026-12-07"
+  },
+  "idfc first bank::product manager-credit cards": {
+    "company": "IDFC FIRST Bank",
+    "title": "Product Manager-Credit Cards",
+    "ats_score": 68,
+    "fit_score": 72,
+    "reasoning": "The candidate meets the 4\u2011year experience requirement and the title is appropriate, but the resume lacks several core product\u2011management keywords from the JD, lowering the ATS score; the strongest gap is the absence of common analytics and prioritization tools.",
+    "missing_keywords": [
+      "OKRs",
+      "A/B testing",
+      "Mixpanel",
+      "Snowflake",
+      "NPS improvement"
+    ],
+    "fit_flags": [
+      "domain_match",
+      "skills_match",
+      "ats_keyword_poor"
+    ],
+    "date_found": "2026-12-07",
+    "date_last_seen": "2026-12-07"
+  },
+  "capgemini::fbs- customer experience product manager - ai/ llm /operations": {
+    "company": "Capgemini",
+    "title": "FBS- Customer Experience Product Manager - AI/ LLM /Operations",
+    "ats_score": 66,
+    "fit_score": 71,
+    "reasoning": "Hard rules pass (4 years experience, no senior title). The resume covers many AI and product management terms but misses several core JD keywords such as Conversational AI and A/B testing, limiting the ATS score. The strongest keyword gap is the lack of any mention of A/B testing/experimentation.",
+    "missing_keywords": [
+      "Conversational AI",
+      "A/B testing",
+      "Root cause analysis",
+      "Performance monitoring",
+      "Contact center operations"
+    ],
+    "fit_flags": [
+      "strong_genai_fit",
+      "strong_saas_fit",
+      "skills_match",
+      "ats_keyword_rich"
+    ],
+    "date_found": "2026-12-07",
+    "date_last_seen": "2026-12-07"
+  },
+  "enreap::product manager": {
+    "company": "enreap",
+    "title": "Product Manager",
+    "ats_score": 68,
+    "fit_score": 78,
+    "reasoning": "The candidate meets the 4-year experience requirement and the title aligns with the target role, but the resume lacks several typical product manager keywords that would boost ATS ranking.",
+    "missing_keywords": [
+      "OKRs",
+      "A/B testing",
+      "Mixpanel",
+      "RICE prioritization",
+      "NPS improvement"
+    ],
+    "fit_flags": [
+      "strong_saas_fit",
+      "strong_genai_fit",
+      "skills_match",
+      "ats_keyword_poor"
+    ],
+    "date_found": "2026-12-07",
+    "date_last_seen": "2026-12-07"
+  },
+  "globallogic::ai product manager irc308539": {
+    "company": "GlobalLogic",
+    "title": "AI Product Manager IRC308539",
+    "ats_score": 68,
+    "fit_score": 85,
+    "reasoning": "Hard rules are satisfied; the resume covers many AI and product management terms but misses several JD-specific keywords like RFP and client engagement, lowering the ATS score. Strong GenAI and SaaS experience drives a high fit score.",
+    "missing_keywords": [
+      "RFP development",
+      "solution proposals",
+      "technical response preparation",
+      "client interaction / stakeholder engagement",
+      "AI Harness development",
+      "emerging AI technologies"
+    ],
+    "fit_flags": [
+      "strong_genai_fit",
+      "strong_saas_fit",
+      "domain_match",
+      "skills_match",
+      "ats_keyword_rich"
+    ],
+    "date_found": "2026-12-07",
+    "date_last_seen": "2026-12-07"
+  },
+  "eaton::product owner - digital finance": {
+    "company": "Eaton",
+    "title": "Product Owner - Digital Finance",
+    "ats_score": 68,
+    "fit_score": 72,
+    "reasoning": "The candidate meets the 4\u2011year experience requirement and the title is appropriate, but the resume lacks several JD\u2011specific tools and methodologies, lowering the ATS score; the strongest gap is the absence of explicit OKR or A/B testing experience.",
+    "missing_keywords": [
+      "OKRs",
+      "A/B testing",
+      "Mixpanel",
+      "Snowflake",
+      "NPS improvement"
+    ],
+    "fit_flags": [
+      "domain_match",
+      "skills_match",
+      "strong_genai_fit",
+      "ats_keyword_rich"
+    ],
+    "date_found": "2026-12-07",
+    "date_last_seen": "2026-12-07"
+  },
+  "zettamine labs pvt. ltd.::[e3g8aaa7] ot security product owner": {
+    "company": "ZettaMine Labs Pvt. Ltd.",
+    "title": "[E3G8AAA7] OT Security Product Owner",
+    "ats_score": 68,
+    "fit_score": 45,
+    "reasoning": "No hard rule violations; the resume contains many product management keywords but lacks OT security\u2011specific terms, leading to a moderate ATS score and low domain fit.",
+    "missing_keywords": [
+      "OT security",
+      "cybersecurity risk assessment",
+      "NIST framework",
+      "incident response",
+      "CIS controls",
+      "security monitoring",
+      "security product roadmap"
+    ],
+    "fit_flags": [
+      "domain_mismatch",
+      "skills_gap",
+      "strong_saas_fit"
+    ],
+    "date_found": "2026-12-07",
+    "date_last_seen": "2026-12-07"
+  },
+  "aspen technology::product owner": {
+    "company": "Aspen Technology",
+    "title": "Product Owner",
+    "ats_score": 65,
+    "fit_score": 78,
+    "reasoning": "The candidate meets the 4-year experience requirement and title seniority constraints, but the job description provides no concrete keywords, resulting in moderate ATS keyword coverage; the biggest gap is the lack of explicit methodology terms like OKRs or A/B testing.",
+    "missing_keywords": [
+      "OKRs",
+      "A/B testing",
+      "Mixpanel",
+      "Snowflake",
+      "RICE prioritization"
+    ],
+    "fit_flags": [
+      "strong_saas_fit",
+      "strong_genai_fit",
+      "skills_match"
+    ],
+    "date_found": "2026-12-07",
+    "date_last_seen": "2026-12-07"
   }
 }
