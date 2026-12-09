@@ -1570,7 +1570,7 @@
       "ats_keyword_rich"
     ],
     "date_found": "2026-05-07",
-    "date_last_seen": "2026-12-08"
+    "date_last_seen": "2026-12-09"
   },
   "transunion::product owner, ipi - global fraud solutions": {
     "company": "TransUnion",
@@ -4129,7 +4129,7 @@
       "skills_gap"
     ],
     "date_found": "2026-05-13",
-    "date_last_seen": "2026-12-08"
+    "date_last_seen": "2026-12-09"
   },
   "nykaa::product manager ii - personalisation": {
     "company": "Nykaa",
@@ -5561,7 +5561,7 @@
       "ats_keyword_rich"
     ],
     "date_found": "2026-05-14",
-    "date_last_seen": "2026-12-03"
+    "date_last_seen": "2026-12-09"
   },
   "unacademy::product manager": {
     "company": "Unacademy",
@@ -31625,7 +31625,7 @@
       "ats_keyword_rich"
     ],
     "date_found": "2026-08-22",
-    "date_last_seen": "2026-09-15"
+    "date_last_seen": "2026-12-09"
   },
   "nudge::product manager": {
     "company": "Nudge",
@@ -40317,7 +40317,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-10-09",
-    "date_last_seen": "2026-11-23"
+    "date_last_seen": "2026-12-09"
   },
   "magicmind technologies::product manager": {
     "company": "Magicmind Technologies",
@@ -41965,7 +41965,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-10-16",
-    "date_last_seen": "2026-11-18"
+    "date_last_seen": "2026-12-09"
   },
   "smallcase::ai product manager": {
     "company": "smallcase",
@@ -47299,7 +47299,7 @@
       "ats_keyword_rich"
     ],
     "date_found": "2026-11-18",
-    "date_last_seen": "2026-12-03"
+    "date_last_seen": "2026-12-09"
   },
   "visa::technical product manager": {
     "company": "Visa",
@@ -47368,7 +47368,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-11-18",
-    "date_last_seen": "2026-11-20"
+    "date_last_seen": "2026-12-09"
   },
   "firstclub::firstclub - product manager - supply chain domain": {
     "company": "FirstClub",
@@ -51104,7 +51104,7 @@
       "ats_keyword_rich"
     ],
     "date_found": "2026-12-07",
-    "date_last_seen": "2026-12-08"
+    "date_last_seen": "2026-12-09"
   },
   "enreap::product manager": {
     "company": "enreap",
@@ -51237,7 +51237,7 @@
       "skills_match"
     ],
     "date_found": "2026-12-08",
-    "date_last_seen": "2026-12-08"
+    "date_last_seen": "2026-12-09"
   },
   "dimension1::product manager (ai)": {
     "company": "Dimension1",
@@ -51299,7 +51299,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-12-08",
-    "date_last_seen": "2026-12-08"
+    "date_last_seen": "2026-12-09"
   },
   "syngenta::product specialist (product manager) lsv crops - pune": {
     "company": "Syngenta",
@@ -51359,7 +51359,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-12-08",
-    "date_last_seen": "2026-12-08"
+    "date_last_seen": "2026-12-09"
   },
   "mexybo::growth product manager": {
     "company": "Mexybo",
@@ -51397,5 +51397,100 @@
     ],
     "date_found": "2026-12-08",
     "date_last_seen": "2026-12-08"
+  },
+  "changejar technologies::associate product manager - retention": {
+    "company": "Changejar Technologies",
+    "title": "Associate Product Manager - Retention",
+    "ats_score": 60,
+    "fit_score": 55,
+    "reasoning": "Hard rules are satisfied (4 years experience, appropriate title). The resume misses key retention\u2011focused terms such as \"behavioral data\", \"personalization\" and \"A/B testing\", lowering the ATS score. Domain mismatch with fintech savings reduces the fit score.",
+    "missing_keywords": [
+      "behavioral data",
+      "personalization",
+      "A/B testing",
+      "retention metrics",
+      "customer insights",
+      "funnels",
+      "NPS improvement"
+    ],
+    "fit_flags": [
+      "domain_mismatch",
+      "skills_gap",
+      "strong_saas_fit"
+    ],
+    "date_found": "2026-12-09",
+    "date_last_seen": "2026-12-09"
+  },
+  "inmobi advertising::product manager- ad supply platform.": {
+    "company": "InMobi Advertising",
+    "title": "Product Manager- Ad Supply Platform.",
+    "ats_score": 68,
+    "fit_score": 62,
+    "reasoning": "Hard rules are satisfied (4 years experience, no senior title). The resume covers many core product and technical skills but lacks several ad\u2011tech and platform\u2011specific terms, lowering the ATS score. The biggest keyword gap is the absence of ad\u2011supply and inventory\u2011partner terminology.",
+    "missing_keywords": [
+      "inventory partner integration",
+      "ad tech ecosystem",
+      "omnichannel performance metrics",
+      "A/B testing",
+      "OKRs",
+      "two-sided platform",
+      "NPS improvement",
+      "MAU growth"
+    ],
+    "fit_flags": [
+      "domain_match",
+      "skills_match",
+      "strong_genai_fit",
+      "ats_keyword_poor"
+    ],
+    "date_found": "2026-12-09",
+    "date_last_seen": "2026-12-09"
+  },
+  "guidewire software::platform product manager - cloud common services (atmos)": {
+    "company": "Guidewire Software",
+    "title": "Platform Product Manager - Cloud Common Services (Atmos)",
+    "ats_score": 68,
+    "fit_score": 72,
+    "reasoning": "The candidate meets the 4\u2011year experience requirement and the title is appropriate, but the resume lacks several cloud\u2011platform specific terms common in the JD, lowering the ATS score; the strongest keyword gap is the absence of explicit cloud\u2011native/API terminology.",
+    "missing_keywords": [
+      "cloud native architecture",
+      "API management",
+      "OKRs",
+      "A/B testing",
+      "metrics and monitoring (e.g., Prometheus, Grafana)"
+    ],
+    "fit_flags": [
+      "strong_saas_fit",
+      "strong_genai_fit",
+      "ats_keyword_rich",
+      "domain_match"
+    ],
+    "date_found": "2026-12-09",
+    "date_last_seen": "2026-12-09"
+  },
+  "agivant technologies::product manager - ai solutions": {
+    "company": "Agivant Technologies",
+    "title": "Product Manager - AI Solutions",
+    "ats_score": 68,
+    "fit_score": 78,
+    "reasoning": "The candidate meets the 3\u2011year minimum (has 4 years) and no senior title rule is triggered; the main gap is missing several AI\u2011specific and go\u2011to\u2011market keywords.",
+    "missing_keywords": [
+      "LLMs",
+      "AI agents",
+      "evaluation and guardrails",
+      "pricing and packaging strategy",
+      "buyer personas and value proposition",
+      "market research and competitive analysis",
+      "go-to-market launch planning"
+    ],
+    "fit_flags": [
+      "strong_genai_fit",
+      "strong_saas_fit",
+      "domain_match",
+      "skills_match",
+      "ats_keyword_rich"
+    ],
+    "date_found": "2026-12-09",
+    "date_last_seen": "2026-12-09"
   }
 }
