@@ -1570,7 +1570,7 @@
       "ats_keyword_rich"
     ],
     "date_found": "2026-05-07",
-    "date_last_seen": "2026-12-09"
+    "date_last_seen": "2026-12-10"
   },
   "transunion::product owner, ipi - global fraud solutions": {
     "company": "TransUnion",
@@ -11692,7 +11692,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-05-30",
-    "date_last_seen": "2026-11-19"
+    "date_last_seen": "2026-12-10"
   },
   "ctruh::ai product manager": {
     "company": "Ctruh",
@@ -18732,7 +18732,7 @@
       "domain_match"
     ],
     "date_found": "2026-06-26",
-    "date_last_seen": "2026-12-08"
+    "date_last_seen": "2026-12-10"
   },
   "granules india limited::project manager / product manager  \u2013 transformation office": {
     "company": "Granules India Limited",
@@ -47368,7 +47368,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-11-18",
-    "date_last_seen": "2026-12-09"
+    "date_last_seen": "2026-12-10"
   },
   "firstclub::firstclub - product manager - supply chain domain": {
     "company": "FirstClub",
@@ -47863,7 +47863,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-11-20",
-    "date_last_seen": "2026-11-20"
+    "date_last_seen": "2026-12-10"
   },
   "iq-eq::dms product owner (sharepoint online)": {
     "company": "IQ-EQ",
@@ -48022,7 +48022,7 @@
       "skills_match"
     ],
     "date_found": "2026-11-20",
-    "date_last_seen": "2026-11-20"
+    "date_last_seen": "2026-12-10"
   },
   "google::product manager, ads customer lifecycle": {
     "company": "Google",
@@ -49314,7 +49314,7 @@
       "ats_keyword_rich"
     ],
     "date_found": "2026-11-26",
-    "date_last_seen": "2026-11-28"
+    "date_last_seen": "2026-12-10"
   },
   "novartis india::product manager, ai products": {
     "company": "Novartis India",
@@ -51237,7 +51237,7 @@
       "skills_match"
     ],
     "date_found": "2026-12-08",
-    "date_last_seen": "2026-12-09"
+    "date_last_seen": "2026-12-10"
   },
   "dimension1::product manager (ai)": {
     "company": "Dimension1",
@@ -51492,5 +51492,267 @@
     ],
     "date_found": "2026-12-09",
     "date_last_seen": "2026-12-09"
+  },
+  "meesho::product manager ii - voice ai": {
+    "company": "Meesho",
+    "title": "Product Manager II - Voice AI",
+    "ats_score": 78,
+    "fit_score": 68,
+    "reasoning": "The resume meets the 4\u2011year requirement and contains many JD keywords, but lacks several core voice\u2011AI and e\u2011commerce specific terms, lowering the fit.",
+    "missing_keywords": [
+      "Voice AI",
+      "A/B testing",
+      "OKRs",
+      "NPS improvement",
+      "Marketplace dynamics",
+      "Two\u2011sided platform",
+      "User research interviews",
+      "Competition analysis"
+    ],
+    "fit_flags": [
+      "strong_genai_fit",
+      "strong_saas_fit",
+      "domain_mismatch",
+      "skills_gap",
+      "ats_keyword_rich"
+    ],
+    "date_found": "2026-12-10",
+    "date_last_seen": "2026-12-10"
+  },
+  "vodafone::product manager strategic inventory-dgm": {
+    "company": "Vodafone",
+    "title": "Product Manager Strategic Inventory-DGM",
+    "ats_score": 62,
+    "fit_score": 55,
+    "reasoning": "The resume meets the hard rules (4 years experience, no senior title), but lacks many telecom\u2011specific keywords and inventory\u2011management terms, lowering the ATS score; the biggest gap is the absence of fixed\u2011line/telecom domain language.",
+    "missing_keywords": [
+      "fixed\u2011line telecommunications",
+      "enterprise inventory management",
+      "product vision and roadmap",
+      "investment decision management",
+      "OKRs or RICE prioritization"
+    ],
+    "fit_flags": [
+      "domain_mismatch",
+      "skills_gap",
+      "ats_keyword_poor"
+    ],
+    "date_found": "2026-12-10",
+    "date_last_seen": "2026-12-10"
+  },
+  "bottomline::product manager": {
+    "company": "Bottomline",
+    "title": "Product Manager",
+    "ats_score": 25,
+    "fit_score": 25,
+    "reasoning": "The JD title includes 'Senior', triggering hard rule 3, so both scores must be below 30 regardless of experience; the biggest keyword gap is the absence of any payment\u2011specific terminology.",
+    "missing_keywords": [
+      "payments hub",
+      "transform",
+      "margin optimization",
+      "vendor management",
+      "compliance and audit readiness"
+    ],
+    "fit_flags": [
+      "senior_role",
+      "skills_gap"
+    ],
+    "date_found": "2026-12-10",
+    "date_last_seen": "2026-12-10"
+  },
+  "info edge india ltd::product manager": {
+    "company": "Info Edge India Ltd",
+    "title": "Product Manager",
+    "ats_score": 72,
+    "fit_score": 68,
+    "reasoning": "The candidate meets the 2\u2011year minimum and has a relevant title, but the resume lacks several JD\u2011specific terms (e.g., A/B testing, OKRs, Mixpanel). Overall keyword overlap is solid but not exhaustive.",
+    "missing_keywords": [
+      "A/B testing",
+      "OKRs",
+      "Mixpanel",
+      "Snowflake",
+      "Jobs-to-be-Done",
+      "RICE prioritization",
+      "growth hacking",
+      "NPS improvement",
+      "MAU growth"
+    ],
+    "fit_flags": [
+      "domain_match",
+      "strong_genai_fit",
+      "skills_match"
+    ],
+    "date_found": "2026-12-10",
+    "date_last_seen": "2026-12-10"
+  },
+  "inmobi::product manager- ad supply platform": {
+    "company": "InMobi",
+    "title": "Product Manager- Ad Supply Platform",
+    "ats_score": 52,
+    "fit_score": 55,
+    "reasoning": "Hard rules are satisfied (4 years experience, no senior title). The resume lacks many platform\u2011specific terms from the ad\u2011supply JD, leading to a modest ATS score, and the candidate's domain (travel SaaS, GenAI) only loosely aligns with ad\u2011tech supply platforms.",
+    "missing_keywords": [
+      "inventory partner integration",
+      "ad tech platform",
+      "API design for supply interfaces",
+      "partner onboarding metrics",
+      "quality and cost optimization",
+      "A/B testing",
+      "OKRs",
+      "two\u2011sided marketplace dynamics"
+    ],
+    "fit_flags": [
+      "domain_mismatch",
+      "skills_gap",
+      "strong_saas_fit",
+      "ats_keyword_poor"
+    ],
+    "date_found": "2026-12-10",
+    "date_last_seen": "2026-12-10"
+  },
+  "solarwinds::product manager - database observability": {
+    "company": "SolarWinds",
+    "title": "Product Manager - Database Observability",
+    "ats_score": 55,
+    "fit_score": 45,
+    "reasoning": "Hard rules pass, but the resume lacks many database-specific keywords and tools required by the JD, leading to a moderate ATS score; the candidate's SaaS and GenAI background only loosely aligns with the database observability domain.",
+    "missing_keywords": [
+      "Oracle",
+      "PostgreSQL",
+      "MySQL",
+      "Confluence",
+      "Microsoft Teams",
+      "database performance monitoring",
+      "DBA persona",
+      "SRE persona",
+      "pricing and launch activities"
+    ],
+    "fit_flags": [
+      "domain_mismatch",
+      "skills_gap",
+      "ats_keyword_poor"
+    ],
+    "date_found": "2026-12-10",
+    "date_last_seen": "2026-12-10"
+  },
+  "inmobi::product manager \u2013 ads data platform": {
+    "company": "InMobi",
+    "title": "Product Manager \u2013 Ads Data Platform",
+    "ats_score": 58,
+    "fit_score": 66,
+    "reasoning": "Hard rules are satisfied (4 years experience, no senior title). ATS score is moderate due to limited overlap with data\u2011platform specific terminology; the biggest keyword gap is the lack of explicit data\u2011quality and identity\u2011graph terms.",
+    "missing_keywords": [
+      "data quality",
+      "freshness",
+      "lineage",
+      "identity graph",
+      "analytics store",
+      "SLAs",
+      "ad tech",
+      "mobile/CTV integration"
+    ],
+    "fit_flags": [
+      "strong_saas_fit",
+      "strong_genai_fit",
+      "skills_gap"
+    ],
+    "date_found": "2026-12-10",
+    "date_last_seen": "2026-12-10"
+  },
+  "hsbc::ai product owner": {
+    "company": "HSBC",
+    "title": "AI Product Owner",
+    "ats_score": 45,
+    "fit_score": 55,
+    "reasoning": "The candidate meets the 4\u2011year requirement and title seniority rules, but the resume lacks many AI\u2011financial\u2011crime specific keywords from the JD, resulting in a low ATS match; the biggest gap is the absence of financial\u2011crime terminology.",
+    "missing_keywords": [
+      "financial crime",
+      "alert triage",
+      "adverse-media review",
+      "SAR narrative drafting",
+      "false\u2011positive reduction",
+      "model guardrails",
+      "explainability",
+      "investment case",
+      "detect uplift"
+    ],
+    "fit_flags": [
+      "domain_mismatch",
+      "skills_gap",
+      "strong_genai_fit"
+    ],
+    "date_found": "2026-12-10",
+    "date_last_seen": "2026-12-10"
+  },
+  "factset::associate product manager \u2013 ai foundry data mesh & partner integrations": {
+    "company": "FactSet",
+    "title": "Associate Product Manager \u2013 AI Foundry Data Mesh & Partner Integrations",
+    "ats_score": 58,
+    "fit_score": 68,
+    "reasoning": "The candidate meets the 2\u2011year minimum and seniority requirements, but the resume lacks many core JD terms (vectorization, embedding, financial data, etc.), lowering the ATS score; the strongest gap is the absence of financial\u2011domain keywords.",
+    "missing_keywords": [
+      "vectorization",
+      "embedding",
+      "chunking",
+      "financial data",
+      "APIs",
+      "partner integrations",
+      "data mesh",
+      "MCP",
+      "decision framework (e.g., RICE/OKR)"
+    ],
+    "fit_flags": [
+      "skills_match",
+      "domain_match",
+      "strong_genai_fit",
+      "ats_keyword_poor"
+    ],
+    "date_found": "2026-12-10",
+    "date_last_seen": "2026-12-10"
+  },
+  "factset::product manager, factset programmatic environment": {
+    "company": "FactSet",
+    "title": "Product Manager, FactSet Programmatic Environment",
+    "ats_score": 38,
+    "fit_score": 62,
+    "reasoning": "The resume lacks explicit JD keywords, resulting in a low ATS score, but the candidate's SaaS and GenAI experience aligns reasonably with the role.",
+    "missing_keywords": [
+      "OKRs",
+      "A/B testing",
+      "Mixpanel",
+      "Snowflake",
+      "RICE prioritization"
+    ],
+    "fit_flags": [
+      "skills_match",
+      "domain_match",
+      "ats_keyword_poor"
+    ],
+    "date_found": "2026-12-10",
+    "date_last_seen": "2026-12-10"
+  },
+  "altrus ai::product owner, insurance product": {
+    "company": "Altrus AI",
+    "title": "Product Owner, Insurance Product",
+    "ats_score": 55,
+    "fit_score": 50,
+    "reasoning": "The candidate meets the 4\u2011year experience requirement and the title aligns reasonably, but the resume lacks insurance\u2011specific terminology and many JD keywords, lowering both scores.",
+    "missing_keywords": [
+      "Insurance policy lifecycle",
+      "Regulatory compliance",
+      "Risk assessment",
+      "Claims processing",
+      "Underwriting workflow",
+      "Insurance market analysis",
+      "Policy pricing models",
+      "Customer NPS improvement"
+    ],
+    "fit_flags": [
+      "domain_mismatch",
+      "skills_gap",
+      "ats_keyword_poor"
+    ],
+    "date_found": "2026-12-10",
+    "date_last_seen": "2026-12-10"
   }
 }
