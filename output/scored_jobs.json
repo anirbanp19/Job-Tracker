@@ -282,7 +282,7 @@
       "ats_keyword_rich"
     ],
     "date_found": "2026-05-05",
-    "date_last_seen": "2026-12-12"
+    "date_last_seen": "2026-12-13"
   },
   "simplilearn::product manager (growth)": {
     "company": "Simplilearn",
@@ -17879,7 +17879,7 @@
       "skills_gap"
     ],
     "date_found": "2026-06-23",
-    "date_last_seen": "2026-11-21"
+    "date_last_seen": "2026-12-13"
   },
   "pepsico::digital product manager": {
     "company": "PepsiCo",
@@ -24112,7 +24112,7 @@
       "ats_keyword_rich"
     ],
     "date_found": "2026-07-17",
-    "date_last_seen": "2026-09-11"
+    "date_last_seen": "2026-12-13"
   },
   "amazon::product manager - tech, timehub": {
     "company": "Amazon",
@@ -26945,7 +26945,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-07-31",
-    "date_last_seen": "2026-12-11"
+    "date_last_seen": "2026-12-13"
   },
   "almabetter::product manager": {
     "company": "AlmaBetter",
@@ -27799,7 +27799,7 @@
       "skills_gap"
     ],
     "date_found": "2026-08-04",
-    "date_last_seen": "2026-11-22"
+    "date_last_seen": "2026-12-13"
   },
   "amber::ai technical product manager": {
     "company": "Amber",
@@ -36495,7 +36495,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-09-19",
-    "date_last_seen": "2026-09-21"
+    "date_last_seen": "2026-12-13"
   },
   "vysystems::product owner": {
     "company": "VySystems",
@@ -36538,7 +36538,7 @@
       "ats_keyword_rich"
     ],
     "date_found": "2026-09-19",
-    "date_last_seen": "2026-12-12"
+    "date_last_seen": "2026-12-13"
   },
   "accelya::specialist - product owner": {
     "company": "Accelya",
@@ -40180,7 +40180,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-10-08",
-    "date_last_seen": "2026-12-12"
+    "date_last_seen": "2026-12-13"
   },
   "deutsche bank::product manager \u2013 procurement technology \u2013 contingency workforce management, vp": {
     "company": "Deutsche Bank",
@@ -42272,7 +42272,7 @@
       "skills_match"
     ],
     "date_found": "2026-10-17",
-    "date_last_seen": "2026-10-17"
+    "date_last_seen": "2026-12-13"
   },
   "lpl financial global capability center::avp, data product owner \u2013 transactions, positions & books and records (tbar)": {
     "company": "LPL Financial Global Capability Center",
@@ -44533,7 +44533,7 @@
       "skills_gap"
     ],
     "date_found": "2026-10-30",
-    "date_last_seen": "2026-12-11"
+    "date_last_seen": "2026-12-13"
   },
   "lotusflare::product manager": {
     "company": "LotusFlare",
@@ -51779,7 +51779,7 @@
       "skills_match"
     ],
     "date_found": "2026-12-11",
-    "date_last_seen": "2026-12-12"
+    "date_last_seen": "2026-12-13"
   },
   "elsevier::product manager": {
     "company": "Elsevier",
@@ -51800,7 +51800,7 @@
       "skills_match"
     ],
     "date_found": "2026-12-11",
-    "date_last_seen": "2026-12-11"
+    "date_last_seen": "2026-12-13"
   },
   "symphonyai::product manager": {
     "company": "SymphonyAI",
@@ -51825,7 +51825,7 @@
       "skills_match"
     ],
     "date_found": "2026-12-11",
-    "date_last_seen": "2026-12-11"
+    "date_last_seen": "2026-12-13"
   },
   "razorpay::product manager ii - payment methods": {
     "company": "Razorpay",
@@ -51875,7 +51875,7 @@
       "strong_saas_fit"
     ],
     "date_found": "2026-12-11",
-    "date_last_seen": "2026-12-12"
+    "date_last_seen": "2026-12-13"
   },
   "infobeans::product manager \u2013 core product management / ai": {
     "company": "InfoBeans",
@@ -51897,7 +51897,7 @@
       "domain_match"
     ],
     "date_found": "2026-12-11",
-    "date_last_seen": "2026-12-12"
+    "date_last_seen": "2026-12-13"
   },
   "tripstack::product manager": {
     "company": "tripstack",
@@ -51920,7 +51920,7 @@
       "skills_match"
     ],
     "date_found": "2026-12-11",
-    "date_last_seen": "2026-12-12"
+    "date_last_seen": "2026-12-13"
   },
   "venxr::associate product manager": {
     "company": "Venxr",
@@ -51945,7 +51945,7 @@
       "ats_keyword_rich"
     ],
     "date_found": "2026-12-11",
-    "date_last_seen": "2026-12-12"
+    "date_last_seen": "2026-12-13"
   },
   "epam systems::product manager - scrum master": {
     "company": "EPAM Systems",
@@ -52095,7 +52095,7 @@
       "skills_match"
     ],
     "date_found": "2026-12-12",
-    "date_last_seen": "2026-12-12"
+    "date_last_seen": "2026-12-13"
   },
   "stackave solutions::product owner": {
     "company": "Stackave Solutions",
@@ -52135,5 +52135,140 @@
     ],
     "date_found": "2026-12-12",
     "date_last_seen": "2026-12-12"
+  },
+  "relx::product manager": {
+    "company": "RELX",
+    "title": "Product manager",
+    "ats_score": 68,
+    "fit_score": 65,
+    "reasoning": "The candidate meets the 4\u2011year experience requirement and title level, but the resume lacks several identity\u2011access specific terms from the JD, lowering the ATS score; the strongest keyword gap is the absence of \"Identity and Access Management\" related language.",
+    "missing_keywords": [
+      "Identity and Access Management",
+      "API Management",
+      "Spec\u2011Driven Development (SDD)",
+      "Security and Compliance",
+      "Customer onboarding metrics",
+      "Roadmap planning",
+      "Sign\u2011in experience",
+      "OKRs"
+    ],
+    "fit_flags": [
+      "domain_match",
+      "skills_match",
+      "strong_genai_fit",
+      "strong_saas_fit",
+      "ats_keyword_poor"
+    ],
+    "date_found": "2026-12-13",
+    "date_last_seen": "2026-12-13"
+  },
+  "amazon::product manager ii, rapid local fulfillment": {
+    "company": "Amazon",
+    "title": "Product Manager II, Rapid Local Fulfillment",
+    "ats_score": 82,
+    "fit_score": 86,
+    "reasoning": "The resume meets the 4\u2011year experience requirement and contains many of the likely Amazon PM keywords, but lacks several core Amazon\u2011specific terms such as A/B testing and OKRs.",
+    "missing_keywords": [
+      "A/B testing",
+      "OKRs",
+      "Metrics dashboards",
+      "Customer obsession",
+      "Marketplace dynamics"
+    ],
+    "fit_flags": [
+      "strong_saas_fit",
+      "strong_genai_fit",
+      "ats_keyword_rich",
+      "domain_match",
+      "skills_match"
+    ],
+    "date_found": "2026-12-13",
+    "date_last_seen": "2026-12-13"
+  },
+  "albertsons companies india::digital product manager - personalization [t500-30152]": {
+    "company": "Albertsons Companies India",
+    "title": "Digital Product Manager - Personalization [T500-30152]",
+    "ats_score": 68,
+    "fit_score": 75,
+    "reasoning": "No hard rule violations; the resume contains many relevant keywords (Jira, Agile, SaaS, GenAI, stakeholder management) but lacks several JD\u2011specific terms, leading to a moderate ATS score and a good overall fit.",
+    "missing_keywords": [
+      "A/B testing",
+      "OKRs",
+      "Metrics tracking",
+      "User segmentation",
+      "Personalization"
+    ],
+    "fit_flags": [
+      "domain_match",
+      "skills_match",
+      "strong_genai_fit",
+      "ats_keyword_rich"
+    ],
+    "date_found": "2026-12-13",
+    "date_last_seen": "2026-12-13"
+  },
+  "techdome::product manager, enterprise ai solutions": {
+    "company": "Techdome",
+    "title": "Product Manager, Enterprise AI Solutions",
+    "ats_score": 68,
+    "fit_score": 78,
+    "reasoning": "The candidate meets the 4\u2011year experience requirement and the title aligns closely with the target role, but the job description provides few explicit keywords, resulting in moderate ATS keyword coverage; the most notable gap is the absence of explicit enterprise AI platform terminology.",
+    "missing_keywords": [
+      "OKRs",
+      "A/B testing",
+      "Mixpanel",
+      "Snowflake",
+      "PLG strategy"
+    ],
+    "fit_flags": [
+      "strong_genai_fit",
+      "strong_saas_fit",
+      "ats_keyword_poor"
+    ],
+    "date_found": "2026-12-13",
+    "date_last_seen": "2026-12-13"
+  },
+  "vanguard::product manager, specialist": {
+    "company": "Vanguard",
+    "title": "Product Manager, Specialist",
+    "ats_score": 68,
+    "fit_score": 78,
+    "reasoning": "The candidate meets the 4\u2011year experience requirement and the title aligns reasonably with the target role, but the JD lacks explicit keywords, resulting in moderate ATS confidence; the most notable gap is the absence of common product\u2011management frameworks such as OKRs and A/B testing.",
+    "missing_keywords": [
+      "OKRs",
+      "A/B testing",
+      "Roadmap planning",
+      "User research",
+      "Metrics tracking",
+      "NPS improvement"
+    ],
+    "fit_flags": [
+      "strong_genai_fit",
+      "strong_saas_fit",
+      "skills_match"
+    ],
+    "date_found": "2026-12-13",
+    "date_last_seen": "2026-12-13"
+  },
+  "state street::technical product manager - platform ui, officer": {
+    "company": "State Street",
+    "title": "Technical Product Manager - Platform UI, Officer",
+    "ats_score": 45,
+    "fit_score": 72,
+    "reasoning": "No explicit years requirement violated; however the JD provides virtually no keyword guidance, resulting in a low ATS match. The strongest gap is the absence of common product management metrics and frameworks.",
+    "missing_keywords": [
+      "OKRs",
+      "A/B testing",
+      "Metrics dashboards (e.g., Mixpanel, Amplitude)",
+      "RICE prioritization",
+      "User segmentation analysis"
+    ],
+    "fit_flags": [
+      "strong_saas_fit",
+      "strong_genai_fit",
+      "skills_match"
+    ],
+    "date_found": "2026-12-13",
+    "date_last_seen": "2026-12-13"
   }
 }
