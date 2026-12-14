@@ -11692,7 +11692,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-05-30",
-    "date_last_seen": "2026-12-10"
+    "date_last_seen": "2026-12-14"
   },
   "ctruh::ai product manager": {
     "company": "Ctruh",
@@ -16496,7 +16496,7 @@
       "skills_match"
     ],
     "date_found": "2026-06-17",
-    "date_last_seen": "2026-06-17"
+    "date_last_seen": "2026-12-14"
   },
   "impact analytics::product manager": {
     "company": "Impact Analytics",
@@ -18397,7 +18397,7 @@
       "strong_saas_fit"
     ],
     "date_found": "2026-06-25",
-    "date_last_seen": "2026-11-13"
+    "date_last_seen": "2026-12-14"
   },
   "accedepro private limited::product manager (observability) | 4-6 y | bangalore (hybrid) | quick starter |": {
     "company": "Accedepro Private Limited",
@@ -36538,7 +36538,7 @@
       "ats_keyword_rich"
     ],
     "date_found": "2026-09-19",
-    "date_last_seen": "2026-12-13"
+    "date_last_seen": "2026-12-14"
   },
   "accelya::specialist - product owner": {
     "company": "Accelya",
@@ -39717,7 +39717,7 @@
       "skills_gap"
     ],
     "date_found": "2026-10-07",
-    "date_last_seen": "2026-10-09"
+    "date_last_seen": "2026-12-14"
   },
   "asktalos::technical product manager \u2013 b2b saas": {
     "company": "AskTalos",
@@ -48439,7 +48439,7 @@
       "skills_match"
     ],
     "date_found": "2026-11-23",
-    "date_last_seen": "2026-11-25"
+    "date_last_seen": "2026-12-14"
   },
   "anchanto::product manager - wms": {
     "company": "Anchanto",
@@ -52074,7 +52074,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-12-11",
-    "date_last_seen": "2026-12-12"
+    "date_last_seen": "2026-12-14"
   },
   "serrala::product owner (sap) - 3265": {
     "company": "Serrala",
@@ -52183,7 +52183,7 @@
       "skills_match"
     ],
     "date_found": "2026-12-13",
-    "date_last_seen": "2026-12-13"
+    "date_last_seen": "2026-12-14"
   },
   "albertsons companies india::digital product manager - personalization [t500-30152]": {
     "company": "Albertsons Companies India",
@@ -52226,7 +52226,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-12-13",
-    "date_last_seen": "2026-12-13"
+    "date_last_seen": "2026-12-14"
   },
   "vanguard::product manager, specialist": {
     "company": "Vanguard",
@@ -52270,5 +52270,121 @@
     ],
     "date_found": "2026-12-13",
     "date_last_seen": "2026-12-13"
+  },
+  "narayana health::associate product manager": {
+    "company": "Narayana Health",
+    "title": "Associate Product Manager",
+    "ats_score": 78,
+    "fit_score": 70,
+    "reasoning": "The candidate meets the 3\u2011year minimum (has 4 years) and title matches; the resume covers most core keywords but lacks healthcare\u2011specific terms.",
+    "missing_keywords": [
+      "Healthcare domain experience",
+      "Electronic Health Records (EHR)",
+      "HIPAA compliance",
+      "OKRs",
+      "A/B testing"
+    ],
+    "fit_flags": [
+      "domain_match",
+      "skills_match",
+      "strong_genai_fit",
+      "ats_keyword_rich"
+    ],
+    "date_found": "2026-12-14",
+    "date_last_seen": "2026-12-14"
+  },
+  "factset::associate product manager - apis / mcp": {
+    "company": "FactSet",
+    "title": "Associate Product Manager - APIs / MCP",
+    "ats_score": 55,
+    "fit_score": 65,
+    "reasoning": "The candidate meets the 4\u2011year experience requirement and has an appropriate title, but the resume lacks many API\u2011specific keywords from the JD, lowering the ATS score; the biggest gap is the absence of API design and management terminology.",
+    "missing_keywords": [
+      "API design",
+      "RESTful APIs",
+      "API documentation (Swagger/OpenAPI)",
+      "MCP (Managed Cloud Platform)",
+      "Second\u2011level support",
+      "Product roadmap",
+      "User personas",
+      "Data\u2011backed recommendations",
+      "Endpoint monitoring"
+    ],
+    "fit_flags": [
+      "strong_saas_fit",
+      "strong_genai_fit",
+      "skills_gap"
+    ],
+    "date_found": "2026-12-14",
+    "date_last_seen": "2026-12-14"
+  },
+  "infobeans::product manager": {
+    "company": "InfoBeans",
+    "title": "Product Manager",
+    "ats_score": 45,
+    "fit_score": 70,
+    "reasoning": "The resume meets the 4-year experience requirement and no hard rule is triggered, but the job description provides no concrete keywords, resulting in low ATS keyword density; the strongest gap is the lack of typical product manager terminology such as OKRs and A/B testing.",
+    "missing_keywords": [
+      "OKRs",
+      "A/B testing",
+      "Roadmap planning",
+      "Metrics tracking (e.g., MAU, NPS)",
+      "User segmentation",
+      "Data analytics tools (e.g., Mixpanel, Amplitude)",
+      "Prioritization framework (e.g., RICE, MoSCoW)",
+      "Product lifecycle management"
+    ],
+    "fit_flags": [
+      "strong_saas_fit",
+      "strong_genai_fit",
+      "skills_match"
+    ],
+    "date_found": "2026-12-14",
+    "date_last_seen": "2026-12-14"
+  },
+  "infinity learn::associate product manager": {
+    "company": "Infinity Learn",
+    "title": "Associate Product Manager",
+    "ats_score": 66,
+    "fit_score": 68,
+    "reasoning": "The candidate meets the years and title requirements, but the resume lacks several JD-specific keywords such as gamification and A/B testing, lowering the ATS score; the biggest gap is the absence of explicit experimentation and go\u2011to\u2011market language.",
+    "missing_keywords": [
+      "gamification",
+      "A/B testing",
+      "product\u2011led growth loops",
+      "go\u2011to\u2011market strategy",
+      "marketing collaboration",
+      "consumer product focus",
+      "behavioral experimentation framework"
+    ],
+    "fit_flags": [
+      "domain_match",
+      "skills_match",
+      "strong_genai_fit",
+      "ats_keyword_poor"
+    ],
+    "date_found": "2026-12-14",
+    "date_last_seen": "2026-12-14"
+  },
+  "infratech insights::technical product manager": {
+    "company": "InfraTech Insights",
+    "title": "Technical Product Manager",
+    "ats_score": 45,
+    "fit_score": 70,
+    "reasoning": "The resume meets the 4\u2011year experience requirement and contains relevant product management experience, but the job description provides no concrete keywords, resulting in a low ATS match; the biggest gap is the lack of explicit JD\u2011specific tools and methodologies.",
+    "missing_keywords": [
+      "OKRs",
+      "A/B testing",
+      "Mixpanel",
+      "Snowflake",
+      "RICE prioritization"
+    ],
+    "fit_flags": [
+      "strong_saas_fit",
+      "strong_genai_fit",
+      "skills_match"
+    ],
+    "date_found": "2026-12-14",
+    "date_last_seen": "2026-12-14"
   }
 }
