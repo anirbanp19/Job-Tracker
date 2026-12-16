@@ -37381,7 +37381,7 @@
       "skills_match"
     ],
     "date_found": "2026-09-24",
-    "date_last_seen": "2026-11-26"
+    "date_last_seen": "2026-12-16"
   },
   "techdome::product manager": {
     "company": "Techdome",
@@ -44533,7 +44533,7 @@
       "skills_gap"
     ],
     "date_found": "2026-10-30",
-    "date_last_seen": "2026-12-13"
+    "date_last_seen": "2026-12-16"
   },
   "lotusflare::product manager": {
     "company": "LotusFlare",
@@ -52749,6 +52749,54 @@
       "strong_saas_fit",
       "strong_genai_fit",
       "skills_match"
+    ],
+    "date_found": "2026-12-16",
+    "date_last_seen": "2026-12-16"
+  },
+  "labra io technologies private limited::associate product manager - bangalore": {
+    "company": "LABRA IO TECHNOLOGIES PRIVATE LIMITED",
+    "title": "Associate Product Manager - Bangalore",
+    "ats_score": 68,
+    "fit_score": 78,
+    "reasoning": "The candidate meets the 3\u2011year minimum (has 4 years) and title matches, but several JD\u2011specific terms are missing, lowering the ATS score; overall domain and skill alignment are strong.",
+    "missing_keywords": [
+      "cloud-native",
+      "pricing strategy",
+      "competitive landscape analysis",
+      "gap analysis",
+      "product-market fit",
+      "opportunity discovery",
+      "documentation mastery",
+      "backlog grooming",
+      "OKRs"
+    ],
+    "fit_flags": [
+      "strong_saas_fit",
+      "strong_genai_fit",
+      "skills_match",
+      "ats_keyword_rich"
+    ],
+    "date_found": "2026-12-16",
+    "date_last_seen": "2026-12-16"
+  },
+  "applied materials::product manager": {
+    "company": "Applied Materials",
+    "title": "Product Manager",
+    "ats_score": 78,
+    "fit_score": 65,
+    "reasoning": "The resume meets the hard rules and contains many JD keywords, but lacks several domain\u2011specific terms related to semiconductor tool applications and performance optimization, lowering the fit score.",
+    "missing_keywords": [
+      "product roadmap development",
+      "customer technology integration",
+      "system performance optimization",
+      "high\u2011volume production (HVP) solutions",
+      "multidisciplinary hardware team leadership"
+    ],
+    "fit_flags": [
+      "skills_match",
+      "domain_mismatch",
+      "strong_saas_fit",
+      "ats_keyword_rich"
     ],
     "date_found": "2026-12-16",
     "date_last_seen": "2026-12-16"
