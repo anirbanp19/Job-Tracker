@@ -2566,7 +2566,7 @@
       "skills_match"
     ],
     "date_found": "2026-05-09",
-    "date_last_seen": "2026-06-23"
+    "date_last_seen": "2026-12-21"
   },
   "us pharmacopeia::product manager (materials program)": {
     "company": "US Pharmacopeia",
@@ -2661,7 +2661,7 @@
       "domain_mismatch"
     ],
     "date_found": "2026-05-09",
-    "date_last_seen": "2026-12-20"
+    "date_last_seen": "2026-12-21"
   },
   "citi::payments product owner - direct debit- vice president": {
     "company": "Citi",
@@ -3102,7 +3102,7 @@
       "ats_keyword_rich"
     ],
     "date_found": "2026-05-10",
-    "date_last_seen": "2026-12-20"
+    "date_last_seen": "2026-12-21"
   },
   "target::product manager - roundel (ad tech)": {
     "company": "Target",
@@ -16571,7 +16571,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-06-18",
-    "date_last_seen": "2026-10-03"
+    "date_last_seen": "2026-12-21"
   },
   "englishbhashi::associate product manager(clevertap)": {
     "company": "EnglishBhashi",
@@ -21543,7 +21543,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-07-07",
-    "date_last_seen": "2026-12-20"
+    "date_last_seen": "2026-12-21"
   },
   "razorpay::product manager ii - ai": {
     "company": "Razorpay",
@@ -23586,7 +23586,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-07-15",
-    "date_last_seen": "2026-07-17"
+    "date_last_seen": "2026-12-21"
   },
   "the blue venture fund::product owner": {
     "company": "The Blue Venture Fund",
@@ -23816,7 +23816,7 @@
       "ats_keyword_rich"
     ],
     "date_found": "2026-07-16",
-    "date_last_seen": "2026-12-20"
+    "date_last_seen": "2026-12-21"
   },
   "eightfold ai::product manager i": {
     "company": "Eightfold AI",
@@ -42574,7 +42574,7 @@
       "skills_gap"
     ],
     "date_found": "2026-10-17",
-    "date_last_seen": "2026-12-19"
+    "date_last_seen": "2026-12-21"
   },
   "mott macdonald::people technology service and experience product manager": {
     "company": "Mott MacDonald",
@@ -46538,7 +46538,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-11-13",
-    "date_last_seen": "2026-12-19"
+    "date_last_seen": "2026-12-21"
   },
   "michael page::5-9 yrs | data product owner | operations | hyderabad | gcp": {
     "company": "Michael Page",
@@ -49774,7 +49774,7 @@
       "skills_match"
     ],
     "date_found": "2026-11-29",
-    "date_last_seen": "2026-11-30"
+    "date_last_seen": "2026-12-21"
   },
   "whatsapp::product manager, whatsapp - india": {
     "company": "WhatsApp",
@@ -50769,7 +50769,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-12-05",
-    "date_last_seen": "2026-12-07"
+    "date_last_seen": "2026-12-21"
   },
   "cybrilla::associate product manager": {
     "company": "Cybrilla",
@@ -53064,7 +53064,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-12-18",
-    "date_last_seen": "2026-12-20"
+    "date_last_seen": "2026-12-21"
   },
   "haber::associate product manager": {
     "company": "Haber",
@@ -53276,7 +53276,7 @@
       "skills_gap"
     ],
     "date_found": "2026-12-19",
-    "date_last_seen": "2026-12-20"
+    "date_last_seen": "2026-12-21"
   },
   "luxoft::product manager": {
     "company": "Luxoft",
@@ -53333,7 +53333,7 @@
       "skills_match"
     ],
     "date_found": "2026-12-20",
-    "date_last_seen": "2026-12-20"
+    "date_last_seen": "2026-12-21"
   },
   "infosys::product manager/consultant - retail/logistics/e-commerce domain": {
     "company": "Infosys",
@@ -53437,5 +53437,167 @@
     ],
     "date_found": "2026-12-20",
     "date_last_seen": "2026-12-20"
+  },
+  "stage-x::associate product manager - ai (fresher)": {
+    "company": "Stage-X",
+    "title": "Associate Product Manager - AI (Fresher)",
+    "ats_score": 78,
+    "fit_score": 82,
+    "reasoning": "The resume meets the years requirement and seniority constraints, but lacks several explicit JD terms like PRD and experimentation; the strongest gap is the absence of explicit \"Metrics/Experiments\" language.",
+    "missing_keywords": [
+      "User research",
+      "User interviews",
+      "PRD",
+      "Prioritization framework (e.g., RICE, OKRs)",
+      "Metrics tracking",
+      "A/B testing",
+      "Experimentation",
+      "AI product curiosity"
+    ],
+    "fit_flags": [
+      "experience_overshoot",
+      "strong_genai_fit",
+      "strong_saas_fit",
+      "skills_match",
+      "ats_keyword_rich"
+    ],
+    "date_found": "2026-12-21",
+    "date_last_seen": "2026-12-21"
+  },
+  "smart food safe::qms product manager": {
+    "company": "Smart Food Safe",
+    "title": "QMS Product Manager",
+    "ats_score": 68,
+    "fit_score": 55,
+    "reasoning": "Hard rules pass (4 years experience, no senior title). The resume contains many SaaS and product management keywords but misses core QMS and food\u2011safety terminology, lowering both scores.",
+    "missing_keywords": [
+      "Quality Management System (QMS)",
+      "Regulatory compliance",
+      "Food safety",
+      "Traceability",
+      "Product vision and roadmap",
+      "OKRs",
+      "Customer research",
+      "A/B testing"
+    ],
+    "fit_flags": [
+      "domain_mismatch",
+      "skills_gap",
+      "ats_keyword_poor"
+    ],
+    "date_found": "2026-12-21",
+    "date_last_seen": "2026-12-21"
+  },
+  "aspire::product manager - stablecoin": {
+    "company": "Aspire",
+    "title": "Product Manager - StableCoin",
+    "ats_score": 48,
+    "fit_score": 72,
+    "reasoning": "No hard rule violations; however, the job description provides no concrete keywords, resulting in low keyword density and a modest ATS score, while the candidate's SaaS and GenAI experience gives a decent fit score.",
+    "missing_keywords": [
+      "OKRs",
+      "A/B testing",
+      "Metrics tracking (e.g., MAU, NPS)",
+      "Product roadmap planning",
+      "User research / Jobs-to-be-Done"
+    ],
+    "fit_flags": [
+      "strong_saas_fit",
+      "strong_genai_fit",
+      "skills_match"
+    ],
+    "date_found": "2026-12-21",
+    "date_last_seen": "2026-12-21"
+  },
+  "scapia::associate product manager": {
+    "company": "Scapia",
+    "title": "Associate Product Manager",
+    "ats_score": 58,
+    "fit_score": 78,
+    "reasoning": "The candidate meets the 3\u2011year minimum (has 4 years) and title matches, but the resume misses several JD\u2011specific keywords like A/B testing and PRDs, lowering the ATS score; overall domain and experience alignment is strong.",
+    "missing_keywords": [
+      "A/B testing",
+      "PRD",
+      "GDS integration",
+      "API integration",
+      "channel manager",
+      "dashboard reporting",
+      "session recordings"
+    ],
+    "fit_flags": [
+      "domain_match",
+      "skills_match",
+      "strong_saas_fit",
+      "ats_keyword_poor",
+      "strong_genai_fit"
+    ],
+    "date_found": "2026-12-21",
+    "date_last_seen": "2026-12-21"
+  },
+  "fidelity investments::product manager - digital assets trading": {
+    "company": "Fidelity Investments",
+    "title": "Product Manager - Digital Assets Trading",
+    "ats_score": 68,
+    "fit_score": 78,
+    "reasoning": "No explicit years requirement or senior title violation, but the JD provides few concrete keywords so keyword density is moderate; the biggest gap is lack of common product analytics tools and frameworks.",
+    "missing_keywords": [
+      "OKRs",
+      "A/B testing",
+      "Mixpanel",
+      "Snowflake",
+      "PLG"
+    ],
+    "fit_flags": [
+      "domain_match",
+      "skills_match",
+      "ats_keyword_poor"
+    ],
+    "date_found": "2026-12-21",
+    "date_last_seen": "2026-12-21"
+  },
+  "straive::product manager _ edtech": {
+    "company": "Straive",
+    "title": "Product Manager _ Edtech",
+    "ats_score": 28,
+    "fit_score": 27,
+    "reasoning": "The JD is for a Senior Product Manager role; the hard rule forces both scores below 30 despite the candidate meeting the 4\u2011year experience requirement. The most important keyword gap is the lack of explicit experience with data annotation and AI model evaluation workflows.",
+    "missing_keywords": [
+      "data annotation",
+      "LLM evaluation",
+      "RLHF",
+      "human\u2011in\u2011the\u2011loop workflows",
+      "continuous model monitoring",
+      "go\u2011to\u2011market strategy",
+      "sales enablement materials",
+      "competitive intelligence"
+    ],
+    "fit_flags": [
+      "senior_role",
+      "skills_gap"
+    ],
+    "date_found": "2026-12-21",
+    "date_last_seen": "2026-12-21"
+  },
+  "vodafone::product owner - digitalone - som": {
+    "company": "Vodafone",
+    "title": "Product Owner - DigitalONE - SOM",
+    "ats_score": 48,
+    "fit_score": 65,
+    "reasoning": "Hard rules pass; ATS score is low due to limited keyword overlap and missing explicit location match, with the biggest gap being lack of common product\u2011owner metrics keywords. Fit score is moderate because the candidate\u2019s SaaS and GenAI experience is transferable to a telecom product owner role.",
+    "missing_keywords": [
+      "OKRs",
+      "A/B testing",
+      "NPS improvement",
+      "Roadmap planning",
+      "KPIs"
+    ],
+    "fit_flags": [
+      "domain_match",
+      "skills_match",
+      "strong_saas_fit",
+      "ats_keyword_poor"
+    ],
+    "date_found": "2026-12-21",
+    "date_last_seen": "2026-12-21"
   }
 }
