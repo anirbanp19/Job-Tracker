@@ -2566,7 +2566,7 @@
       "skills_match"
     ],
     "date_found": "2026-05-09",
-    "date_last_seen": "2026-12-21"
+    "date_last_seen": "2026-12-22"
   },
   "us pharmacopeia::product manager (materials program)": {
     "company": "US Pharmacopeia",
@@ -11107,7 +11107,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-05-28",
-    "date_last_seen": "2026-12-16"
+    "date_last_seen": "2026-12-22"
   },
   "leucine - ai for pharma::associate product manager": {
     "company": "Leucine - AI for Pharma",
@@ -19549,7 +19549,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-06-28",
-    "date_last_seen": "2026-09-29"
+    "date_last_seen": "2026-12-22"
   },
   "finkraft::product manager": {
     "company": "Finkraft",
@@ -40049,7 +40049,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-10-08",
-    "date_last_seen": "2026-12-18"
+    "date_last_seen": "2026-12-22"
   },
   "thommidhi::product manager intern": {
     "company": "Thommidhi",
@@ -46538,7 +46538,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-11-13",
-    "date_last_seen": "2026-12-21"
+    "date_last_seen": "2026-12-22"
   },
   "michael page::5-9 yrs | data product owner | operations | hyderabad | gcp": {
     "company": "Michael Page",
@@ -47842,7 +47842,7 @@
       "strong_saas_fit"
     ],
     "date_found": "2026-11-20",
-    "date_last_seen": "2026-11-21"
+    "date_last_seen": "2026-12-22"
   },
   "amgen::digital product manager/technical product owner": {
     "company": "Amgen",
@@ -48800,7 +48800,7 @@
       "ats_keyword_rich"
     ],
     "date_found": "2026-11-24",
-    "date_last_seen": "2026-11-25"
+    "date_last_seen": "2026-12-22"
   },
   "golden opportunities::product owner - go/jc/4917/2026": {
     "company": "Golden Opportunities",
@@ -49774,7 +49774,7 @@
       "skills_match"
     ],
     "date_found": "2026-11-29",
-    "date_last_seen": "2026-12-21"
+    "date_last_seen": "2026-12-22"
   },
   "whatsapp::product manager, whatsapp - india": {
     "company": "WhatsApp",
@@ -53064,7 +53064,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-12-18",
-    "date_last_seen": "2026-12-21"
+    "date_last_seen": "2026-12-22"
   },
   "haber::associate product manager": {
     "company": "Haber",
@@ -53486,7 +53486,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-12-21",
-    "date_last_seen": "2026-12-21"
+    "date_last_seen": "2026-12-22"
   },
   "aspire::product manager - stablecoin": {
     "company": "Aspire",
@@ -53598,6 +53598,280 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-12-21",
-    "date_last_seen": "2026-12-21"
+    "date_last_seen": "2026-12-22"
+  },
+  "merck kgaa::global product manager": {
+    "company": "Merck KGaA",
+    "title": "Global Product Manager",
+    "ats_score": 38,
+    "fit_score": 44,
+    "reasoning": "The resume meets the 4\u2011year experience rule but lacks many JD\u2011specific terms and the required scientific background, resulting in low keyword density and poor domain fit; the biggest gap is the absence of life\u2011science and stable\u2011isotope terminology.",
+    "missing_keywords": [
+      "stable isotopes",
+      "life science market",
+      "go-to-market strategy",
+      "supply chain coordination",
+      "pricing analysis",
+      "market research in life sciences",
+      "regulatory compliance",
+      "clinical applications",
+      "Excel spreadsheet proficiency"
+    ],
+    "fit_flags": [
+      "domain_mismatch",
+      "skills_gap",
+      "ats_keyword_poor"
+    ],
+    "date_found": "2026-12-22",
+    "date_last_seen": "2026-12-22"
+  },
+  "guidewire::product manager, data platform (data access & integration)": {
+    "company": "Guidewire",
+    "title": "Product Manager, Data Platform (Data Access & Integration)",
+    "ats_score": 48,
+    "fit_score": 62,
+    "reasoning": "The resume meets the years requirement and seniority constraints, but lacks many core data platform and cloud-native keywords, lowering the ATS score; the biggest gap is missing AWS and data ingestion terminology.",
+    "missing_keywords": [
+      "AWS",
+      "cloud-native",
+      "data ingestion",
+      "microservices",
+      "big data ecosystem",
+      "data cataloging",
+      "integration",
+      "enrichment",
+      "metrics and analytics roadmap"
+    ],
+    "fit_flags": [
+      "skills_match",
+      "domain_match",
+      "strong_saas_fit",
+      "ats_keyword_poor"
+    ],
+    "date_found": "2026-12-22",
+    "date_last_seen": "2026-12-22"
+  },
+  "drillbit plagiarism::product manager": {
+    "company": "DrillBit Plagiarism",
+    "title": "Product Manager",
+    "ats_score": 65,
+    "fit_score": 70,
+    "reasoning": "No explicit years or seniority constraints were found, so hard rules pass; however, the job description provides no concrete keywords, leading to a moderate ATS match and a decent fit based on the candidate's SaaS and GenAI experience.",
+    "missing_keywords": [],
+    "fit_flags": [
+      "strong_saas_fit",
+      "strong_genai_fit",
+      "skills_match"
+    ],
+    "date_found": "2026-12-22",
+    "date_last_seen": "2026-12-22"
+  },
+  "bureau::product manager (sdk)": {
+    "company": "Bureau",
+    "title": "Product Manager (SDK)",
+    "ats_score": 68,
+    "fit_score": 78,
+    "reasoning": "The resume meets the 4-year experience requirement and the title aligns with the PM role, but it lacks several core JD keywords, lowering the ATS score; the strongest gap is the absence of explicit metrics and tools like A/B testing or Mixpanel.",
+    "missing_keywords": [
+      "A/B testing",
+      "Mixpanel",
+      "OKRs",
+      "Snowflake",
+      "PLG"
+    ],
+    "fit_flags": [
+      "skills_match",
+      "domain_match",
+      "strong_genai_fit",
+      "strong_saas_fit",
+      "ats_keyword_poor"
+    ],
+    "date_found": "2026-12-22",
+    "date_last_seen": "2026-12-22"
+  },
+  "razorpay::product manager ii - pos": {
+    "company": "Razorpay",
+    "title": "Product Manager II - POS",
+    "ats_score": 44,
+    "fit_score": 55,
+    "reasoning": "Hard rules pass, but the resume lacks many core payments and POS keywords and hardware experience, resulting in a low ATS match; the biggest gap is the absence of payments/merchant onboarding terminology.",
+    "missing_keywords": [
+      "Payments",
+      "POS",
+      "QR code",
+      "UPI",
+      "API integration",
+      "Merchant onboarding",
+      "Go-to-market",
+      "Product marketing",
+      "Hardware certification",
+      "Payment reliability"
+    ],
+    "fit_flags": [
+      "domain_mismatch",
+      "skills_gap",
+      "ats_keyword_poor"
+    ],
+    "date_found": "2026-12-22",
+    "date_last_seen": "2026-12-22"
+  },
+  "cornerstone ondemand::product manager": {
+    "company": "Cornerstone OnDemand",
+    "title": "Product Manager",
+    "ats_score": 78,
+    "fit_score": 85,
+    "reasoning": "The candidate meets the 2\u2011year minimum (has 4 years) and no senior title rule is triggered; the main gap is missing explicit JD terms like roadmap, backlog, and prototype.",
+    "missing_keywords": [
+      "roadmap",
+      "backlog",
+      "release plan",
+      "customer discovery sessions",
+      "prototype",
+      "success metrics",
+      "regression checks",
+      "implementation support"
+    ],
+    "fit_flags": [
+      "strong_genai_fit",
+      "strong_saas_fit",
+      "domain_match"
+    ],
+    "date_found": "2026-12-22",
+    "date_last_seen": "2026-12-22"
+  },
+  "southwest airlines india global innovation center::product owner - redshift": {
+    "company": "Southwest Airlines India Global Innovation Center",
+    "title": "Product Owner - Redshift",
+    "ats_score": 68,
+    "fit_score": 60,
+    "reasoning": "The resume meets the 4\u2011year experience requirement and contains many Agile and Scrum keywords, but lacks several core JD terms such as AWS/Redshift and PI Planning, lowering the ATS score; domain overlap is decent but missing data\u2011platform experience reduces the fit score.",
+    "missing_keywords": [
+      "AWS",
+      "Redshift",
+      "PI Planning",
+      "product roadmap",
+      "change management"
+    ],
+    "fit_flags": [
+      "domain_match",
+      "skills_match",
+      "strong_saas_fit",
+      "ats_keyword_poor"
+    ],
+    "date_found": "2026-12-22",
+    "date_last_seen": "2026-12-22"
+  },
+  "opus technologies::product owner/manager - ai": {
+    "company": "Opus Technologies",
+    "title": "Product Owner/Manager - AI",
+    "ats_score": 72,
+    "fit_score": 81,
+    "reasoning": "The resume meets the 4\u2011year experience requirement and the title aligns with the target role, yielding a solid ATS pass likelihood; the most notable gap is the absence of common product analytics and prioritization tools mentioned in typical AI product owner JD's.",
+    "missing_keywords": [
+      "OKRs",
+      "A/B testing",
+      "Mixpanel",
+      "Snowflake",
+      "RICE prioritization"
+    ],
+    "fit_flags": [
+      "strong_genai_fit",
+      "strong_saas_fit",
+      "ats_keyword_rich",
+      "skills_match",
+      "domain_match"
+    ],
+    "date_found": "2026-12-22",
+    "date_last_seen": "2026-12-22"
+  },
+  "philips::product manager": {
+    "company": "Philips",
+    "title": "Product Manager",
+    "ats_score": 68,
+    "fit_score": 78,
+    "reasoning": "The candidate meets the 4\u2011year experience requirement and the title aligns with the target role, but the JD lacks explicit keywords, resulting in moderate ATS confidence; the most notable gap is the absence of common product\u2011management frameworks such as OKRs.",
+    "missing_keywords": [
+      "OKRs",
+      "A/B testing",
+      "Product roadmap",
+      "User research",
+      "Metrics & KPI tracking",
+      "Market analysis",
+      "Stakeholder alignment framework"
+    ],
+    "fit_flags": [
+      "strong_saas_fit",
+      "strong_genai_fit",
+      "skills_match"
+    ],
+    "date_found": "2026-12-22",
+    "date_last_seen": "2026-12-22"
+  },
+  "google::product manager, payments risk management": {
+    "company": "Google",
+    "title": "Product Manager, Payments Risk Management",
+    "ats_score": 42,
+    "fit_score": 68,
+    "reasoning": "The resume lacks many specific keywords typically found in a Payments Risk Management JD, resulting in a low ATS score, but the candidate's SaaS and GenAI experience makes them a reasonable fit for the role.",
+    "missing_keywords": [
+      "Payments risk assessment",
+      "Fraud detection",
+      "A/B testing",
+      "OKRs",
+      "Risk scoring models",
+      "SQL analytics",
+      "Stakeholder alignment frameworks",
+      "Metrics-driven decision making"
+    ],
+    "fit_flags": [
+      "strong_saas_fit",
+      "strong_genai_fit",
+      "skills_match"
+    ],
+    "date_found": "2026-12-22",
+    "date_last_seen": "2026-12-22"
+  },
+  "avalara::product manager": {
+    "company": "Avalara",
+    "title": "Product Manager",
+    "ats_score": 66,
+    "fit_score": 78,
+    "reasoning": "The candidate meets the 4-year experience requirement and has a relevant Associate Product Manager title, but the JD lacks many specific keywords, leading to moderate ATS confidence; the biggest gap is the absence of common product analytics and prioritization terms.",
+    "missing_keywords": [
+      "OKRs",
+      "A/B testing",
+      "Mixpanel",
+      "Snowflake",
+      "NPS improvement"
+    ],
+    "fit_flags": [
+      "strong_saas_fit",
+      "strong_genai_fit",
+      "skills_match"
+    ],
+    "date_found": "2026-12-22",
+    "date_last_seen": "2026-12-22"
+  },
+  "equifax::technical product owner - career": {
+    "company": "Equifax",
+    "title": "Technical Product Owner - Career",
+    "ats_score": 78,
+    "fit_score": 82,
+    "reasoning": "The resume meets the 4\u2011year experience requirement and aligns well with the product owner role, but lacks several common JD keywords such as OKRs and A/B testing, lowering the ATS score.",
+    "missing_keywords": [
+      "OKRs",
+      "A/B testing",
+      "Mixpanel",
+      "Snowflake",
+      "RICE prioritization"
+    ],
+    "fit_flags": [
+      "skills_match",
+      "strong_saas_fit",
+      "strong_genai_fit",
+      "ats_keyword_rich"
+    ],
+    "date_found": "2026-12-22",
+    "date_last_seen": "2026-12-22"
   }
 }
