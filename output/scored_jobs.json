@@ -9829,7 +9829,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-05-24",
-    "date_last_seen": "2026-12-25"
+    "date_last_seen": "2026-12-26"
   },
   "basf::gde/a - product manager sap authorization (m/f/d)": {
     "company": "BASF",
@@ -15691,7 +15691,7 @@
       "strong_saas_fit"
     ],
     "date_found": "2026-06-16",
-    "date_last_seen": "2026-12-25"
+    "date_last_seen": "2026-12-26"
   },
   "swivl::product manager (ai-first) (3 - 5 years)": {
     "company": "Swivl",
@@ -38956,7 +38956,7 @@
       "strong_saas_fit"
     ],
     "date_found": "2026-10-03",
-    "date_last_seen": "2026-12-06"
+    "date_last_seen": "2026-12-26"
   },
   "aimleap::associate product manager": {
     "company": "AIMLEAP",
@@ -43364,7 +43364,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-10-23",
-    "date_last_seen": "2026-12-06"
+    "date_last_seen": "2026-12-26"
   },
   "msd::product manager- poultry": {
     "company": "MSD",
@@ -48460,7 +48460,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-11-23",
-    "date_last_seen": "2026-11-23"
+    "date_last_seen": "2026-12-26"
   },
   "bt group::product owner, service product team": {
     "company": "BT Group",
@@ -49475,7 +49475,7 @@
       "domain_match"
     ],
     "date_found": "2026-11-27",
-    "date_last_seen": "2026-11-27"
+    "date_last_seen": "2026-12-26"
   },
   "netenrich::product manager": {
     "company": "Netenrich",
@@ -50066,7 +50066,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-12-01",
-    "date_last_seen": "2026-12-25"
+    "date_last_seen": "2026-12-26"
   },
   "accenture in india::product owner - digital sales": {
     "company": "Accenture in India",
@@ -50134,7 +50134,7 @@
       "strong_genai_fit"
     ],
     "date_found": "2026-12-03",
-    "date_last_seen": "2026-12-24"
+    "date_last_seen": "2026-12-26"
   },
   "needl.ai::product manager, gen ai": {
     "company": "Needl.ai",
@@ -50747,7 +50747,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-12-05",
-    "date_last_seen": "2026-12-05"
+    "date_last_seen": "2026-12-26"
   },
   "vodafone::ai platform product owner - vois": {
     "company": "Vodafone",
@@ -54075,7 +54075,7 @@
       "strong_saas_fit"
     ],
     "date_found": "2026-12-24",
-    "date_last_seen": "2026-12-25"
+    "date_last_seen": "2026-12-26"
   },
   "meesho::product manager ii - ranking": {
     "company": "Meesho",
@@ -54099,7 +54099,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-12-24",
-    "date_last_seen": "2026-12-25"
+    "date_last_seen": "2026-12-26"
   },
   "capillary technologies::product manager": {
     "company": "Capillary Technologies",
@@ -54213,7 +54213,7 @@
       "strong_saas_fit"
     ],
     "date_found": "2026-12-24",
-    "date_last_seen": "2026-12-25"
+    "date_last_seen": "2026-12-26"
   },
   "haleon::product manager transactional tax": {
     "company": "Haleon",
@@ -54237,7 +54237,7 @@
       "skills_gap"
     ],
     "date_found": "2026-12-25",
-    "date_last_seen": "2026-12-25"
+    "date_last_seen": "2026-12-26"
   },
   "meesho::product manager ii - mall": {
     "company": "Meesho",
@@ -54262,7 +54262,7 @@
       "strong_saas_fit"
     ],
     "date_found": "2026-12-25",
-    "date_last_seen": "2026-12-25"
+    "date_last_seen": "2026-12-26"
   },
   "loyalty juggernaut::product manager": {
     "company": "Loyalty Juggernaut",
@@ -54289,6 +54289,54 @@
       "ats_keyword_rich"
     ],
     "date_found": "2026-12-25",
-    "date_last_seen": "2026-12-25"
+    "date_last_seen": "2026-12-26"
+  },
+  "siemens healthineers::technical product manager (serviceability and software distribution)": {
+    "company": "Siemens Healthineers",
+    "title": "Technical Product Manager (Serviceability and Software Distribution)",
+    "ats_score": 68,
+    "fit_score": 71,
+    "reasoning": "The resume meets the 4\u2011year experience requirement and contains many relevant keywords, but it lacks several serviceability\u2011specific terms, keeping the ATS score in the mid\u2011range; the biggest gap is the absence of CI/CD and API management terminology.",
+    "missing_keywords": [
+      "CI/CD pipelines",
+      "API management",
+      "Kubernetes",
+      "OKRs",
+      "A/B testing"
+    ],
+    "fit_flags": [
+      "skills_match",
+      "domain_match",
+      "ats_keyword_rich",
+      "strong_saas_fit"
+    ],
+    "date_found": "2026-12-26",
+    "date_last_seen": "2026-12-26"
+  },
+  "walkingtree technologies::product manager": {
+    "company": "WalkingTree Technologies",
+    "title": "Product Manager",
+    "ats_score": 45,
+    "fit_score": 70,
+    "reasoning": "The resume meets the 4\u2011year experience requirement and has no senior\u2011level title conflict, but the job description provides no concrete keywords, resulting in a low ATS match; the candidate\u2019s SaaS and GenAI experience aligns reasonably well with a typical Product Manager role.",
+    "missing_keywords": [
+      "OKRs",
+      "A/B testing",
+      "Product roadmap",
+      "User research",
+      "Metrics & KPI tracking",
+      "Market segmentation",
+      "Customer interviews",
+      "Roadmap prioritization framework (e.g., RICE)",
+      "Growth hacking",
+      "NPS improvement"
+    ],
+    "fit_flags": [
+      "domain_match",
+      "skills_match",
+      "strong_saas_fit"
+    ],
+    "date_found": "2026-12-26",
+    "date_last_seen": "2026-12-26"
   }
 }
