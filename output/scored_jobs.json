@@ -7853,7 +7853,7 @@
       "ats_keyword_rich"
     ],
     "date_found": "2026-05-20",
-    "date_last_seen": "2026-11-07"
+    "date_last_seen": "2026-12-27"
   },
   "mckinsey & company::product manager ii - reach & engagement": {
     "company": "McKinsey & Company",
@@ -18303,7 +18303,7 @@
       "ats_keyword_rich"
     ],
     "date_found": "2026-06-24",
-    "date_last_seen": "2026-12-25"
+    "date_last_seen": "2026-12-27"
   },
   "northern trust::specialist, product owner": {
     "company": "Northern Trust",
@@ -21568,7 +21568,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-07-07",
-    "date_last_seen": "2026-12-25"
+    "date_last_seen": "2026-12-27"
   },
   "razorpay::product manager ii (cross border)": {
     "company": "Razorpay",
@@ -26701,7 +26701,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-07-30",
-    "date_last_seen": "2026-08-01"
+    "date_last_seen": "2026-12-27"
   },
   "juspay::associate product manager": {
     "company": "JUSPAY",
@@ -38956,7 +38956,7 @@
       "strong_saas_fit"
     ],
     "date_found": "2026-10-03",
-    "date_last_seen": "2026-12-26"
+    "date_last_seen": "2026-12-27"
   },
   "aimleap::associate product manager": {
     "company": "AIMLEAP",
@@ -43364,7 +43364,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-10-23",
-    "date_last_seen": "2026-12-26"
+    "date_last_seen": "2026-12-27"
   },
   "msd::product manager- poultry": {
     "company": "MSD",
@@ -46393,7 +46393,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-11-12",
-    "date_last_seen": "2026-12-04"
+    "date_last_seen": "2026-12-27"
   },
   "hdfc bank::product manager": {
     "company": "HDFC Bank",
@@ -50544,7 +50544,7 @@
       "ats_keyword_rich"
     ],
     "date_found": "2026-12-04",
-    "date_last_seen": "2026-12-25"
+    "date_last_seen": "2026-12-27"
   },
   "the network, a navex global company::associate product manager": {
     "company": "The Network, A NAVEX Global Company",
@@ -50726,7 +50726,7 @@
       "ats_keyword_rich"
     ],
     "date_found": "2026-12-05",
-    "date_last_seen": "2026-12-07"
+    "date_last_seen": "2026-12-27"
   },
   "qad::product manager (direct procurement)": {
     "company": "QAD",
@@ -50747,7 +50747,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-12-05",
-    "date_last_seen": "2026-12-26"
+    "date_last_seen": "2026-12-27"
   },
   "vodafone::ai platform product owner - vois": {
     "company": "Vodafone",
@@ -51558,7 +51558,7 @@
       "skills_gap"
     ],
     "date_found": "2026-12-10",
-    "date_last_seen": "2026-12-12"
+    "date_last_seen": "2026-12-27"
   },
   "info edge india ltd::product manager": {
     "company": "Info Edge India Ltd",
@@ -52431,7 +52431,7 @@
       "ats_keyword_rich"
     ],
     "date_found": "2026-12-16",
-    "date_last_seen": "2026-12-17"
+    "date_last_seen": "2026-12-27"
   },
   "englishbhashi::founding product manager \u2013 ai & learning experience": {
     "company": "EnglishBhashi",
@@ -54237,7 +54237,7 @@
       "skills_gap"
     ],
     "date_found": "2026-12-25",
-    "date_last_seen": "2026-12-26"
+    "date_last_seen": "2026-12-27"
   },
   "meesho::product manager ii - mall": {
     "company": "Meesho",
@@ -54262,7 +54262,7 @@
       "strong_saas_fit"
     ],
     "date_found": "2026-12-25",
-    "date_last_seen": "2026-12-26"
+    "date_last_seen": "2026-12-27"
   },
   "loyalty juggernaut::product manager": {
     "company": "Loyalty Juggernaut",
@@ -54289,7 +54289,7 @@
       "ats_keyword_rich"
     ],
     "date_found": "2026-12-25",
-    "date_last_seen": "2026-12-26"
+    "date_last_seen": "2026-12-27"
   },
   "siemens healthineers::technical product manager (serviceability and software distribution)": {
     "company": "Siemens Healthineers",
@@ -54338,5 +54338,77 @@
     ],
     "date_found": "2026-12-26",
     "date_last_seen": "2026-12-26"
+  },
+  "self employeed::product manager": {
+    "company": "self employeed",
+    "title": "PRODUCT MANAGER",
+    "ats_score": 68,
+    "fit_score": 70,
+    "reasoning": "The resume meets the hard rules (4 years experience vs 1 required) and includes many core product management terms, but lacks several fintech\u2011specific keywords and explicit PRD/backlog language, lowering the ATS score; the biggest gap is the missing Go\u2011to\u2011Market and fintech terminology.",
+    "missing_keywords": [
+      "Go-to-Market Strategy",
+      "Product Backlog Management",
+      "PRD",
+      "Fintech",
+      "Treasury",
+      "ERP",
+      "Accounts Payable",
+      "Market Trends Analysis",
+      "Customer Retention"
+    ],
+    "fit_flags": [
+      "domain_match",
+      "skills_match",
+      "strong_saas_fit",
+      "ats_keyword_poor"
+    ],
+    "date_found": "2026-12-27",
+    "date_last_seen": "2026-12-27"
+  },
+  "techdome::product manager \u2013 gen ai": {
+    "company": "TechDome",
+    "title": "Product Manager \u2013 Gen AI",
+    "ats_score": 78,
+    "fit_score": 85,
+    "reasoning": "The candidate meets the 3\u2011year minimum (has 4 years) and title seniority is appropriate, so hard rules pass. The resume covers most core JD keywords but lacks several tool and metric terms.",
+    "missing_keywords": [
+      "Azure DevOps",
+      "Trello",
+      "Asana",
+      "cost per query",
+      "accuracy / latency metrics",
+      "security and compliance requirements",
+      "evaluation scores"
+    ],
+    "fit_flags": [
+      "strong_genai_fit",
+      "strong_saas_fit",
+      "domain_match",
+      "skills_match",
+      "ats_keyword_rich"
+    ],
+    "date_found": "2026-12-27",
+    "date_last_seen": "2026-12-27"
+  },
+  "shuru::product manager": {
+    "company": "Shuru",
+    "title": "Product Manager",
+    "ats_score": 68,
+    "fit_score": 78,
+    "reasoning": "The candidate meets the 4-year experience requirement and the title aligns closely with the target role, but the JD provides no concrete keywords, leading to moderate ATS confidence; the strongest gap is the lack of explicit product metrics like NPS or MAU.",
+    "missing_keywords": [
+      "OKRs",
+      "A/B testing",
+      "NPS improvement",
+      "MAU growth",
+      "Mixpanel"
+    ],
+    "fit_flags": [
+      "strong_saas_fit",
+      "strong_genai_fit",
+      "skills_match"
+    ],
+    "date_found": "2026-12-27",
+    "date_last_seen": "2026-12-27"
   }
 }
