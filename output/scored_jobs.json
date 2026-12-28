@@ -26701,7 +26701,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-07-30",
-    "date_last_seen": "2026-12-27"
+    "date_last_seen": "2026-12-28"
   },
   "juspay::associate product manager": {
     "company": "JUSPAY",
@@ -31512,7 +31512,7 @@
       "ats_keyword_rich"
     ],
     "date_found": "2026-08-21",
-    "date_last_seen": "2026-11-15"
+    "date_last_seen": "2026-12-28"
   },
   "people tech group inc::associate product manager": {
     "company": "People Tech Group Inc",
@@ -31625,7 +31625,7 @@
       "ats_keyword_rich"
     ],
     "date_found": "2026-08-22",
-    "date_last_seen": "2026-12-09"
+    "date_last_seen": "2026-12-28"
   },
   "nudge::product manager": {
     "company": "Nudge",
@@ -38956,7 +38956,7 @@
       "strong_saas_fit"
     ],
     "date_found": "2026-10-03",
-    "date_last_seen": "2026-12-27"
+    "date_last_seen": "2026-12-28"
   },
   "aimleap::associate product manager": {
     "company": "AIMLEAP",
@@ -41710,7 +41710,7 @@
       "skills_match"
     ],
     "date_found": "2026-10-15",
-    "date_last_seen": "2026-10-17"
+    "date_last_seen": "2026-12-28"
   },
   "goodspace ai::product manager": {
     "company": "GoodSpace AI",
@@ -44632,7 +44632,7 @@
       "strong_saas_fit"
     ],
     "date_found": "2026-10-30",
-    "date_last_seen": "2026-12-03"
+    "date_last_seen": "2026-12-28"
   },
   "triomics::associate product manager": {
     "company": "Triomics",
@@ -46393,7 +46393,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-11-12",
-    "date_last_seen": "2026-12-27"
+    "date_last_seen": "2026-12-28"
   },
   "hdfc bank::product manager": {
     "company": "HDFC Bank",
@@ -50726,7 +50726,7 @@
       "ats_keyword_rich"
     ],
     "date_found": "2026-12-05",
-    "date_last_seen": "2026-12-27"
+    "date_last_seen": "2026-12-28"
   },
   "qad::product manager (direct procurement)": {
     "company": "QAD",
@@ -51558,7 +51558,7 @@
       "skills_gap"
     ],
     "date_found": "2026-12-10",
-    "date_last_seen": "2026-12-27"
+    "date_last_seen": "2026-12-28"
   },
   "info edge india ltd::product manager": {
     "company": "Info Edge India Ltd",
@@ -52269,7 +52269,7 @@
       "skills_match"
     ],
     "date_found": "2026-12-13",
-    "date_last_seen": "2026-12-25"
+    "date_last_seen": "2026-12-28"
   },
   "narayana health::associate product manager": {
     "company": "Narayana Health",
@@ -54363,7 +54363,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-12-27",
-    "date_last_seen": "2026-12-27"
+    "date_last_seen": "2026-12-28"
   },
   "techdome::product manager \u2013 gen ai": {
     "company": "TechDome",
@@ -54388,7 +54388,7 @@
       "ats_keyword_rich"
     ],
     "date_found": "2026-12-27",
-    "date_last_seen": "2026-12-27"
+    "date_last_seen": "2026-12-28"
   },
   "shuru::product manager": {
     "company": "Shuru",
@@ -54410,5 +54410,154 @@
     ],
     "date_found": "2026-12-27",
     "date_last_seen": "2026-12-27"
+  },
+  "careerboard::product owner - safe framework": {
+    "company": "CareerBoard",
+    "title": "Product Owner - SAFe Framework",
+    "ats_score": 28,
+    "fit_score": 27,
+    "reasoning": "The JD requires at least 5 years of product ownership experience, but the candidate has only 4 years, triggering a hard rule that forces both scores below 30; the most important missing keyword is 'SAFe'.",
+    "missing_keywords": [
+      "SAFe framework",
+      "SAFe Product Owner/Product Manager certification",
+      "Confluence",
+      "DevOps",
+      "Continuous Delivery pipelines"
+    ],
+    "fit_flags": [
+      "senior_role",
+      "skills_gap"
+    ],
+    "date_found": "2026-12-28",
+    "date_last_seen": "2026-12-28"
+  },
+  "talentxo::product manager": {
+    "company": "TalentXO",
+    "title": "Product Manager",
+    "ats_score": 58,
+    "fit_score": 66,
+    "reasoning": "Hard rules are satisfied (4 years experience meets the 1\u2011year minimum). The resume covers many Agile and SaaS keywords but lacks several FinTech\u2011specific terms and core JD phrases like PRD and backlog management, lowering the ATS score. The strongest keyword gap is the absence of any FinTech or treasury\u2011related terminology.",
+    "missing_keywords": [
+      "PRD",
+      "backlog management",
+      "product analytics",
+      "go-to-market strategy",
+      "FinTech",
+      "Treasury or ERP/AR/AP",
+      "KYC / PAN verification",
+      "Lending"
+    ],
+    "fit_flags": [
+      "domain_match",
+      "skills_match",
+      "strong_saas_fit",
+      "ats_keyword_poor"
+    ],
+    "date_found": "2026-12-28",
+    "date_last_seen": "2026-12-28"
+  },
+  "teksystems::technical product manager": {
+    "company": "TEKsystems",
+    "title": "Technical Product Manager",
+    "ats_score": 68,
+    "fit_score": 77,
+    "reasoning": "The candidate meets the 4\u2011year experience requirement and the title aligns with the role, but the JD lacks explicit keywords that appear in the resume, leading to a moderate ATS score; the strongest gap is the absence of common product management frameworks like OKRs.",
+    "missing_keywords": [
+      "OKRs",
+      "A/B testing",
+      "Mixpanel",
+      "Snowflake",
+      "Product\u2011led growth (PLG)",
+      "RICE prioritization"
+    ],
+    "fit_flags": [
+      "strong_genai_fit",
+      "strong_saas_fit",
+      "ats_keyword_poor"
+    ],
+    "date_found": "2026-12-28",
+    "date_last_seen": "2026-12-28"
+  },
+  "kraft heinz::technical product manager": {
+    "company": "Kraft Heinz",
+    "title": "Technical Product Manager",
+    "ats_score": 68,
+    "fit_score": 72,
+    "reasoning": "The candidate meets the 4\u2011year experience requirement and the location, but the JD lacks explicit keywords, resulting in moderate ATS overlap; the most notable gap is the absence of common product\u2011management frameworks such as OKRs and A/B testing.",
+    "missing_keywords": [
+      "OKRs",
+      "A/B testing",
+      "User research",
+      "Roadmap planning",
+      "Metrics & KPI tracking",
+      "Stakeholder alignment frameworks"
+    ],
+    "fit_flags": [
+      "strong_saas_fit",
+      "strong_genai_fit",
+      "skills_match"
+    ],
+    "date_found": "2026-12-28",
+    "date_last_seen": "2026-12-28"
+  },
+  "capgemini::fbs- agile product manager ii": {
+    "company": "Capgemini",
+    "title": "FBS- Agile Product Manager II",
+    "ats_score": 68,
+    "fit_score": 72,
+    "reasoning": "Hard rules pass (4 years experience, no senior title requirement). The resume covers many core tools and Agile/GenAI terms but misses several JD\u2011specific concepts such as Conversational AI and A/B testing, lowering the ATS score.",
+    "missing_keywords": [
+      "Conversational AI",
+      "A/B testing",
+      "Contact Center Operations",
+      "AI Operations",
+      "Performance monitoring",
+      "Customer Experience (CX) metrics",
+      "Root cause analysis"
+    ],
+    "fit_flags": [
+      "strong_genai_fit",
+      "strong_saas_fit",
+      "skills_match",
+      "ats_keyword_poor"
+    ],
+    "date_found": "2026-12-28",
+    "date_last_seen": "2026-12-28"
+  },
+  "peepul agri::technical product manager \u2013 hardware, robotics & iot": {
+    "company": "Peepul Agri",
+    "title": "Technical Product Manager \u2013 Hardware, Robotics & IoT",
+    "ats_score": 35,
+    "fit_score": 62,
+    "reasoning": "No hard rule violations, but the resume lacks many likely JD-specific keywords and domain experience in hardware/robotics/IoT, leading to a low ATS score and moderate fit.",
+    "missing_keywords": [
+      "IoT",
+      "hardware integration",
+      "robotics",
+      "embedded systems",
+      "sensor data analytics"
+    ],
+    "fit_flags": [
+      "domain_mismatch",
+      "skills_gap",
+      "strong_saas_fit"
+    ],
+    "date_found": "2026-12-28",
+    "date_last_seen": "2026-12-28"
+  },
+  "uniq you- ai+fashion (in stealth mode)::technical product manager": {
+    "company": "Uniq You- AI+Fashion (in Stealth mode)",
+    "title": "Technical Product Manager",
+    "ats_score": 45,
+    "fit_score": 70,
+    "reasoning": "No explicit years requirement or senior title triggers hard rules, but the job description provides virtually no keywords, resulting in a low ATS match; the candidate's SaaS and GenAI experience aligns reasonably with the role.",
+    "missing_keywords": [],
+    "fit_flags": [
+      "domain_match",
+      "skills_match",
+      "ats_keyword_poor"
+    ],
+    "date_found": "2026-12-28",
+    "date_last_seen": "2026-12-28"
   }
 }
