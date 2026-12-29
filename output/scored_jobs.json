@@ -1570,7 +1570,7 @@
       "ats_keyword_rich"
     ],
     "date_found": "2026-05-07",
-    "date_last_seen": "2026-12-10"
+    "date_last_seen": "2026-12-29"
   },
   "transunion::product owner, ipi - global fraud solutions": {
     "company": "TransUnion",
@@ -11107,7 +11107,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-05-28",
-    "date_last_seen": "2026-12-24"
+    "date_last_seen": "2026-12-29"
   },
   "leucine - ai for pharma::associate product manager": {
     "company": "Leucine - AI for Pharma",
@@ -22530,7 +22530,7 @@
       "skills_match"
     ],
     "date_found": "2026-07-11",
-    "date_last_seen": "2026-12-08"
+    "date_last_seen": "2026-12-29"
   },
   "xoxoday::product manager (b2b rewards/loyalty/incentives, ai)": {
     "company": "Xoxoday",
@@ -31512,7 +31512,7 @@
       "ats_keyword_rich"
     ],
     "date_found": "2026-08-21",
-    "date_last_seen": "2026-12-28"
+    "date_last_seen": "2026-12-29"
   },
   "people tech group inc::associate product manager": {
     "company": "People Tech Group Inc",
@@ -34617,7 +34617,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-09-08",
-    "date_last_seen": "2026-11-28"
+    "date_last_seen": "2026-12-29"
   },
   "events by l::principle product manager": {
     "company": "Events by L",
@@ -39601,7 +39601,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-10-07",
-    "date_last_seen": "2026-10-07"
+    "date_last_seen": "2026-12-29"
   },
   "infinity learn::growth product manager": {
     "company": "Infinity Learn",
@@ -41710,7 +41710,7 @@
       "skills_match"
     ],
     "date_found": "2026-10-15",
-    "date_last_seen": "2026-12-28"
+    "date_last_seen": "2026-12-29"
   },
   "goodspace ai::product manager": {
     "company": "GoodSpace AI",
@@ -44632,7 +44632,7 @@
       "strong_saas_fit"
     ],
     "date_found": "2026-10-30",
-    "date_last_seen": "2026-12-28"
+    "date_last_seen": "2026-12-29"
   },
   "triomics::associate product manager": {
     "company": "Triomics",
@@ -49120,7 +49120,7 @@
       "strong_saas_fit"
     ],
     "date_found": "2026-11-25",
-    "date_last_seen": "2026-11-26"
+    "date_last_seen": "2026-12-29"
   },
   "tibil solutions::product manager": {
     "company": "Tibil Solutions",
@@ -51172,7 +51172,7 @@
       "ats_keyword_rich"
     ],
     "date_found": "2026-12-07",
-    "date_last_seen": "2026-12-07"
+    "date_last_seen": "2026-12-29"
   },
   "zettamine labs pvt. ltd.::[e3g8aaa7] ot security product owner": {
     "company": "ZettaMine Labs Pvt. Ltd.",
@@ -54388,7 +54388,7 @@
       "ats_keyword_rich"
     ],
     "date_found": "2026-12-27",
-    "date_last_seen": "2026-12-28"
+    "date_last_seen": "2026-12-29"
   },
   "shuru::product manager": {
     "company": "Shuru",
@@ -54429,7 +54429,7 @@
       "skills_gap"
     ],
     "date_found": "2026-12-28",
-    "date_last_seen": "2026-12-28"
+    "date_last_seen": "2026-12-29"
   },
   "talentxo::product manager": {
     "company": "TalentXO",
@@ -54454,7 +54454,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-12-28",
-    "date_last_seen": "2026-12-28"
+    "date_last_seen": "2026-12-29"
   },
   "teksystems::technical product manager": {
     "company": "TEKsystems",
@@ -54522,7 +54522,7 @@
       "ats_keyword_poor"
     ],
     "date_found": "2026-12-28",
-    "date_last_seen": "2026-12-28"
+    "date_last_seen": "2026-12-29"
   },
   "peepul agri::technical product manager \u2013 hardware, robotics & iot": {
     "company": "Peepul Agri",
@@ -54559,5 +54559,131 @@
     ],
     "date_found": "2026-12-28",
     "date_last_seen": "2026-12-28"
+  },
+  "light & wonder::advanced product manager": {
+    "company": "Light & Wonder",
+    "title": "ADVANCED PRODUCT MANAGER",
+    "ats_score": 55,
+    "fit_score": 45,
+    "reasoning": "Hard rules pass (4 years experience, no senior title requirement). ATS score is moderate because the resume lacks many JD-specific terms and the title is only loosely aligned. The biggest gap is the absence of gaming\u2011industry keywords.",
+    "missing_keywords": [
+      "gaming industry",
+      "casino product development",
+      "slot machine integration",
+      "product positioning",
+      "pricing strategy",
+      "market penetration",
+      "release management",
+      "quality assurance",
+      "manufacturing coordination",
+      "hardware testing"
+    ],
+    "fit_flags": [
+      "domain_mismatch",
+      "skills_gap",
+      "ats_keyword_poor"
+    ],
+    "date_found": "2026-12-29",
+    "date_last_seen": "2026-12-29"
+  },
+  "shreeshyam consulting::product manager": {
+    "company": "Shreeshyam Consulting",
+    "title": "Product Manager",
+    "ats_score": 68,
+    "fit_score": 65,
+    "reasoning": "The candidate meets the 2\u2011year minimum and has relevant SaaS and Agile experience, but lacks several fintech\u2011specific terms and explicit PRD/backlog language, lowering both scores.",
+    "missing_keywords": [
+      "PRD Writing",
+      "Backlog Management",
+      "Go-to-market Strategy",
+      "Treasury product",
+      "KYC",
+      "ERP",
+      "Accounts Receivable",
+      "Data Analytics (e.g., Mixpanel)",
+      "OKRs"
+    ],
+    "fit_flags": [
+      "skills_match",
+      "domain_mismatch",
+      "ats_keyword_rich"
+    ],
+    "date_found": "2026-12-29",
+    "date_last_seen": "2026-12-29"
+  },
+  "razorpay::product manager ii - rize": {
+    "company": "Razorpay",
+    "title": "Product Manager II - Rize",
+    "ats_score": 66,
+    "fit_score": 60,
+    "reasoning": "The candidate meets the 4\u2011year experience requirement and title level, but lacks fintech\u2011specific keywords and domain experience, leading to moderate ATS and fit scores; the biggest gap is missing payment\u2011related terminology.",
+    "missing_keywords": [
+      "Payments",
+      "Fintech",
+      "Fraud detection",
+      "Automated reconciliation",
+      "Payroll automation",
+      "Risk intelligence",
+      "A/B testing",
+      "OKRs",
+      "Marketplace dynamics",
+      "PLG"
+    ],
+    "fit_flags": [
+      "domain_mismatch",
+      "skills_gap",
+      "strong_saas_fit"
+    ],
+    "date_found": "2026-12-29",
+    "date_last_seen": "2026-12-29"
+  },
+  "astellas pharma::r&d data product manager": {
+    "company": "Astellas Pharma",
+    "title": "R&D Data Product Manager",
+    "ats_score": 58,
+    "fit_score": 45,
+    "reasoning": "No hard rule violations, but the resume lacks many data\u2011domain and R&D specific terms from the JD, resulting in a modest ATS score and a low fit due to domain mismatch.",
+    "missing_keywords": [
+      "data governance",
+      "clinical stakeholder",
+      "data stewardship",
+      "privacy compliance",
+      "roadmap planning",
+      "portfolio prioritization",
+      "OKRs",
+      "AI\u2011readiness assessment"
+    ],
+    "fit_flags": [
+      "domain_mismatch",
+      "skills_gap",
+      "ats_keyword_poor"
+    ],
+    "date_found": "2026-12-29",
+    "date_last_seen": "2026-12-29"
+  },
+  "cglia solutions llp::assistant product manager": {
+    "company": "CGLIA Solutions LLP",
+    "title": "Assistant Product Manager",
+    "ats_score": 72,
+    "fit_score": 68,
+    "reasoning": "The candidate meets the 3\u2011year minimum and title level, so hard rules do not penalize; however the resume lacks several domain\u2011specific terms from the JD, lowering the ATS score. The biggest keyword gap is the absence of \"regulatory compliance\" language.",
+    "missing_keywords": [
+      "regulatory compliance",
+      "research administration",
+      "life sciences",
+      "data analytics",
+      "feature prioritization",
+      "roadmap development",
+      "business rules",
+      "use cases",
+      "AI/ML"
+    ],
+    "fit_flags": [
+      "domain_match",
+      "skills_match",
+      "strong_genai_fit"
+    ],
+    "date_found": "2026-12-29",
+    "date_last_seen": "2026-12-29"
   }
 }
